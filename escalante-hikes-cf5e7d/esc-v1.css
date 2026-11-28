@@ -110,6 +110,35 @@ figure figcaption{font-size:.88rem;color:var(--grey);margin-top:6px}
 
 .ways-note{margin:16px 0 0;max-width:72ch}
 
+/* booking bar on every page and every width (Sunny, 2026-11-28: no scrolling to find how to book) */
+.bookbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);border-top:2px solid var(--tan);box-shadow:0 -4px 14px rgba(31,31,31,.12);
+  padding:10px max(20px,calc((100% - 1100px)/2 + 20px));align-items:center;justify-content:space-between;gap:16px}
+.bookbar .bb-t{font:700 1.4rem/1.1 var(--display);color:var(--ink)}
+.bookbar .bb-t small{display:block;font:400 .86rem/1.35 Lato,sans-serif;color:var(--grey);margin-top:2px}
+.bookbar .bb-b{display:flex;gap:10px}
+.bookbar .btn{padding:12px 18px;white-space:nowrap;margin:0}
+body.trip{padding-bottom:80px}
+@media(max-width:760px){
+  .bookbar{padding:9px 12px}
+  .bookbar .bb-t{display:none}
+  .bookbar .bb-b{flex:1}
+  .bookbar .bb-b .btn{flex:1;text-align:center;padding:12px 6px;font-size:.78rem}
+  body.trip{padding-bottom:68px}
+}
+/* the page title sits on the top photo on wider screens, so nobody has to scroll to learn what the page is (Sunny, 2026-11-28).
+   A warm brown wash at the foot of the photo keeps the white type readable; phones keep the title just below the photo. */
+@media(min-width:761px){
+  .hero.below{position:relative}
+  .hero.below::after{display:block;content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(180deg,rgba(52,30,18,0) 42%,rgba(52,30,18,.38) 70%,rgba(52,30,18,.68) 100%)}
+  .hero.below .hero-inner{position:absolute;left:0;right:0;bottom:0;z-index:2;max-width:1100px;margin:0 auto;padding:0 20px 30px;color:#fff}
+  .hero.below .crumbs,.hero.below .crumbs a{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+  .hero.below h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  .hero.below .tag{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+  /* the whole photo and its title fit on the first screen, above the booking bar */
+  .hero.below .hero-img,.hero.below.full .hero-img{max-height:calc(100vh - 240px);min-height:380px}
+}
+
 /* preview only: numbered open-question marks and the list they point to */
 a.ph-mark{text-decoration:none;font-size:.86em;white-space:nowrap;padding:0 1px}
 a.ph-mark:hover,a.ph-mark:focus{text-decoration:underline}
