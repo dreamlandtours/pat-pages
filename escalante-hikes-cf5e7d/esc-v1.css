@@ -95,6 +95,19 @@ figure figcaption{font-size:.88rem;color:var(--grey);margin-top:6px}
 /* a full-width hero that keeps a whole standing or climbing figure in frame on wide screens */
 @media(min-width:761px){.hero.below.full .hero-img{aspect-ratio:2.3/1;max-height:none}}
 
+/* Dreamland colours instead of black (Sunny, 2026-11-28): the title band under each top photo is cream with a red title,
+   the preview bar and placeholder chips are canyon red, and photo placeholders are tan. The footer stays the main site's dark brown. */
+.hero.below{background:var(--cream);color:var(--ink)}
+.hero.below .crumbs{text-shadow:none}
+.hero.below .crumbs a{color:var(--red)}
+.hero.below h1{color:var(--red);text-shadow:none}
+.hero.below .tag{color:var(--green);text-shadow:none}
+.hero.below .level{border-color:var(--tan)}
+.hero.below .level b{background:var(--tan);color:var(--ink)}
+.hero.below .level i{color:var(--ink);border-left-color:rgba(31,31,31,.3)}
+.ribbon,.signup .ph{background:var(--red)}
+.media figure,.media .vid,.strip figure,.hikes a.ph{background:var(--tan)}
+
 /* preview only: numbered open-question marks and the list they point to */
 a.ph-mark{text-decoration:none;font-size:.86em;white-space:nowrap;padding:0 1px}
 a.ph-mark:hover,a.ph-mark:focus{text-decoration:underline}
