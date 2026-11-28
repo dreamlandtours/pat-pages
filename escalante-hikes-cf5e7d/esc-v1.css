@@ -92,6 +92,9 @@ figure figcaption{font-size:.88rem;color:var(--grey);margin-top:6px}
   .hero.below.tall .hero-inner{position:relative;z-index:1}
 }
 
+/* a full-width hero that keeps a whole standing or climbing figure in frame on wide screens */
+@media(min-width:761px){.hero.below.full .hero-img{aspect-ratio:2.3/1;max-height:none}}
+
 /* preview only: numbered open-question marks and the list they point to */
 a.ph-mark{text-decoration:none;font-size:.86em;white-space:nowrap;padding:0 1px}
 a.ph-mark:hover,a.ph-mark:focus{text-decoration:underline}
