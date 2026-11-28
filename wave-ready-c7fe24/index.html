@@ -265,7 +265,10 @@ footer .fine2{border-top:1px solid rgba(247,240,225,.14);margin-top:20px;padding
 .wordmark.by{font-family:inherit;font-weight:600;font-size:.92rem;letter-spacing:0;white-space:normal;line-height:1.35}
 .hero-sub{margin:14px 0 0;font-size:.88rem;color:#e9d9c4}.hero-sub .hero-link{font-weight:400;border-bottom-width:1px}
 .note .why{color:var(--ink);font-size:1.05rem;max-width:68ch;margin:0 0 4px}
-.go-btn{margin-top:14px}
+.cta-band{padding:36px 0}
+.cta-card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px 28px;flex-wrap:wrap}
+.cta-card h2{font-family:var(--disp);font-size:clamp(1.35rem,3vw,1.7rem);margin:0;line-height:1.15}
+.cta-card p{margin:6px 0 0;color:var(--ink-2)}
 @media(max-width:680px){.facts{grid-template-columns:minmax(0,1fr)}}
 
 @media(max-width:680px){
@@ -316,8 +319,12 @@ footer .fine2{border-top:1px solid rgba(247,240,225,.14);margin-top:20px;padding
   <div><b>How Wave permits work</b>Everyone needs a permit, with a guide or without. The BLM allows 64 people a day, chosen by two lotteries: one online, four months ahead, and one on your phone two days ahead while you're near Kanab or Page. Fewer than 1 in 10 applicants win.</div>
   <div><b>Hiking stats</b><dl class="stats"><dt>Distance</dt><dd>Minimum 6.4 miles round trip</dd><dt>Difficulty</dt><dd>Strenuous, per the BLM</dd><dt>Route</dt><dd>Off-trail for most of the way</dd><dt>Shade and water</dt><dd>None</dd><dt>Footing</dt><dd>Deep sand and sloping sandstone</dd><dt>Cell coverage</dt><dd>Spotty at the trailhead, mostly none on the route</dd><dt>Trailhead access</dt><dd>Wire Pass, 8 miles down House Rock Valley Road, a dirt road that can be impassable when wet</dd></dl></div>
  </div>
- <p class="go">Answer a dozen short questions, about three minutes, to see whether a guide would make your day easier and what to plan for either way.</p>
- <button class="btn btn-primary go-btn" onclick="startQuiz()">Take the quiz</button></div></div>
+ </div></div>
+
+<section class="cta-band"><div class="wrap"><div class="cta-card">
+ <div><h2>Curious how The Wave might go for you?</h2><p>A dozen short questions, about three minutes.</p></div>
+ <button class="btn btn-primary btn-lg" onclick="startQuiz()">Take the quiz</button>
+</div></div></section>
 
 <section id="quizSec"><div class="wrap narrow">
  <div class="card" id="quizCard">
@@ -333,7 +340,7 @@ footer .fine2{border-top:1px solid rgba(247,240,225,.14);margin-top:20px;padding
 <section id="trust"><div class="wrap narrow">
  <h2 class="trust-h">Who made this</h2>
  <p class="trust-lead"><span class="wr">Wave Ready</span> is made by search-and-rescue volunteers, Wave Safety Patrol members and Wave guides who live in Kanab.</p>
- <p class="trust-lead">Dreamland Safari Tours, a Kanab tour company, pays for and hosts this site, and every result links to Dreamland's tours. Any guide the BLM authorizes can take you; the BLM's Arizona Strip office, 435-688-3200, has the list.</p>
+ <p class="trust-lead">Dreamland Safari Tours, a Kanab tour company, pays for and hosts this site. Any guide the BLM authorizes can take you; the BLM's Arizona Strip office, 435-688-3200, has the list.</p>
 </div></section>
 
 <section style="background:var(--paper-2);border-top:1px solid var(--line)"><div class="wrap narrow">
