@@ -12,7 +12,7 @@ Peekaboo and Spooky are two slot canyons at Dry Fork, down Hole-in-the-Rock Road
 - Underfoot: Sand, slickrock and tight slots, with a 12-foot scramble into Peekaboo
 - Tight spots: Spooky narrows to about 10 inches. Ask us if that worries you.
 - Meeting town: Escalante, Utah
-- Group size: Ten guests at most, with two guides
+- Group size: Up to ten guests, one guide for every five
 - Kind of day: A lighter day. Still physical.
 
 ## Price

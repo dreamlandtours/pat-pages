@@ -12,7 +12,7 @@ The Cosmic Ashtray is a guided day hike near Escalante in southern Utah. We walk
 - Underfoot: Bare slickrock and soft sand, no trail
 - Shade and water: None once we leave the trucks
 - Meeting town: Escalante, Utah
-- Group size: Ten guests at most, with two guides
+- Group size: Up to ten guests, one guide for every five
 - Kind of day: Challenging. A full, active day.
 
 ## Price

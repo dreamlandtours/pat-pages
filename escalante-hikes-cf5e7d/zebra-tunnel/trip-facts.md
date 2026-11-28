@@ -12,7 +12,7 @@ Zebra and Tunnel are two slot canyons near Escalante in southern Utah. Our guide
 - Underfoot: Sand, slickrock and narrow slots
 - Water: The slots often hold water. Expect wet feet, sometimes waist deep or more, and cold.
 - Meeting town: Escalante, Utah
-- Group size: Ten guests at most, with two guides
+- Group size: Up to ten guests, one guide for every five
 - Kind of day: A lighter day. Still physical.
 
 ## Price
@@ -27,7 +27,7 @@ Zebra and Tunnel are two slot canyons near Escalante in southern Utah. Our guide
 - Slots are the first thing we change when rain is in the forecast.
 
 ## What to bring
-- Shoes that can get wet
+- Shoes that can get wet. See our guide to shoes for water hiking .
 - A small daypack
 - Layers, and something dry to change into
 - Your lunch

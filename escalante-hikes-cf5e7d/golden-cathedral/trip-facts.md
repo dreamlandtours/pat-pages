@@ -12,7 +12,7 @@ The Golden Cathedral is a guided day hike in the Escalante canyons of southern U
 - Underfoot: Slickrock, sand and river cobbles
 - The river: One wade each way, ankle to thigh deep, and cold
 - Meeting town: Escalante, Utah
-- Group size: Ten guests at most, with two guides
+- Group size: Up to ten guests, one guide for every five
 - Kind of day: Strenuous. One of our toughest Escalante days.
 
 ## Price
