@@ -8,7 +8,7 @@ The Golden Cathedral is a guided day hike in the Escalante canyons of southern U
 
 ## Facts
 - Distance: About 10 miles round trip
-- Length of the day: 10 to 12 hours from Escalante, drive included
+- Day length: 10 to 12 hours from Escalante, drive included
 - Underfoot: Slickrock, sand and river cobbles
 - The river: One wade each way, ankle to thigh deep, and cold
 - Meeting town: Escalante, Utah

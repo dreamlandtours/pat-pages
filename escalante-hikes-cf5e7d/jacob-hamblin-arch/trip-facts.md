@@ -8,7 +8,7 @@ Jacob Hamblin Arch is a guided day hike into Coyote Gulch, a side canyon of the 
 
 ## Facts
 - Distance: 12 miles round trip
-- Length of the day: A full day from Escalante
+- Day length: A full day from Escalante
 - Underfoot: Hardy terrain: open desert, then the creek
 - Route: Non-technical, from Chimney Rock
 - Meeting town: Escalante, Utah
