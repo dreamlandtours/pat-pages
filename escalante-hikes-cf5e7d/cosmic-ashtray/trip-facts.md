@@ -4,7 +4,7 @@ Operator: Dreamland Safari Tours, Kanab, Utah. Phone (801) 251-6036. Page: https
 Last checked: November 24, 2026
 
 ## In brief
-The Cosmic Ashtray is a guided day hike near Escalante in southern Utah. We walk about 8 miles round trip, off-trail over slickrock and sand, about three hours each way, with lunch at the rim. It's about a 9 hour day from the town of Escalante, drive included. You can do it as one day of our five-day Escalante Extravaganza in spring or fall, or as part of a private Escalante trip of three to five days.
+The Cosmic Ashtray is a guided day hike near Escalante in southern Utah. We walk about 8 miles round trip, off-trail over slickrock and sand, about three hours each way, with lunch at the rim. It's about a 9 hour day from the town of Escalante, drive included. You can do it as one day of our five-day Escalante Extravaganza in spring or fall, or as part of a private Escalante trip of three to five days, from $1,575 per group per day, on any dates you choose.
 
 ## Facts
 - Distance: 8 to 9 miles round trip
@@ -22,7 +22,7 @@ The Cosmic Ashtray is a guided day hike near Escalante in southern Utah. We walk
 - Prices are before sales tax and public land use fees. Lunch and lodging are not included.
 
 ## Who it suits
-- About 8 miles over bare slickrock and soft sand, with a steep sandy drop down to the rim near the end, which you climb back up afterward.
+- About 8 miles over bare slickrock and soft sand, with a climb up to the rim near the end.
 - It's remote and open to the sun the whole way. Your guides carry plenty of water and set a steady pace.
 - There's no water source and there are no facilities once we leave the trucks. It's a real backcountry day.
 - It's a long, demanding day, so it's one for adults and older teens.
@@ -47,7 +47,7 @@ The Cosmic Ashtray is a guided day hike near Escalante in southern Utah. We walk
 
 **Is lunch included?** No. Snacks and plenty of water are on us. Bring your own lunch.
 
-**How do I get to Escalante, and where do I stay?** Escalante is a small town on Scenic Byway 12 in southern Utah, and you'll need a car to reach it. The nearest big airports are Las Vegas and Salt Lake City. By road it's about 315 miles from Las Vegas, 285 from Salt Lake City and 270 from Grand Junction, each four and a half to five hours of driving, and 120 miles from Kanab, about two and a half hours. Every hike starts and finishes in town. Lodging isn't part of our price. You book your own place to stay: there are lodges, motels, cabins and campgrounds in and around Escalante, and they fill up in spring and fall.
+**How do I get to Escalante, and where do I stay?** Escalante is a small town on Scenic Byway 12 in southern Utah, and you'll need a car to reach it. The nearest big airports are Las Vegas and Salt Lake City. By road it's about 315 miles from Las Vegas, 285 from Salt Lake City and 270 from Grand Junction, each four and a half to five hours of driving, and 120 miles from Kanab, about two and a half hours. Every hike starts and finishes in town. Lodging isn't part of our price. You book your own place to stay: there are lodges, motels, cabins and campgrounds in and around Escalante, and they fill up in spring and fall. A few places to start with: the Canyon Country Lodge , where we meet each morning; the Escalante Entrada Lodge and the Escalante Canyon Inn (formerly the Circle D), both on Main Street; and Slot Canyons Inn , a bed and breakfast.
 
 **What does it cost to cancel?** Our day tour terms apply. Cancel 30 days or more before your hike and the fee is 15%, or you can take a credit toward a future tour. From 11 to 30 days out it's 25%, from 10 days to 48 hours it's 35%, and inside 48 hours or for a no-show it's 100%. The full wording is on our policies page .
 

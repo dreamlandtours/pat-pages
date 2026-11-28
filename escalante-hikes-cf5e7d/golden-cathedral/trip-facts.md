@@ -4,7 +4,7 @@ Operator: Dreamland Safari Tours, Kanab, Utah. Phone (801) 251-6036. Page: https
 Last checked: November 24, 2026
 
 ## In brief
-The Golden Cathedral is a guided day hike in the Escalante canyons of southern Utah. We walk about 10 miles round trip from the Egypt trailhead: down the slickrock, straight across the plateau to the Escalante River, across the river at the mouth of Neon Canyon, and up the canyon to the alcove. It's a 10 to 12 hour day from the town of Escalante, drive included. You can do it as one day of our five-day Escalante Extravaganza in spring or fall, or as part of a private Escalante trip of three to five days.
+The Golden Cathedral is a guided day hike in the Escalante canyons of southern Utah. We walk about 10 miles round trip from the Egypt trailhead: down the slickrock, straight across the plateau to the Escalante River, across the river at the mouth of Neon Canyon, and up the canyon to the alcove. It's a 10 to 12 hour day from the town of Escalante, drive included. You can do it as one day of our five-day Escalante Extravaganza in spring or fall, or as part of a private Escalante trip of three to five days, from $1,575 per group per day, on any dates you choose.
 
 ## Facts
 - Distance: About 10 miles round trip
@@ -29,7 +29,7 @@ The Golden Cathedral is a guided day hike in the Escalante canyons of southern U
 - With the cold water and the miles, it's a day for adults and strong older teens.
 
 ## What to bring
-- Shoes or boots you don't mind soaking, plus dry socks for after
+- Shoes or boots you don't mind soaking, plus dry socks for after. See our guide to shoes for water hiking .
 - Layers. Mornings can be near freezing in early spring and late fall, and the river is cold.
 - A daypack, and a dry bag for your camera or phone on the crossings
 - Your lunch
@@ -51,7 +51,7 @@ The Golden Cathedral is a guided day hike in the Escalante canyons of southern U
 
 **Is lunch included?** No. Snacks and plenty of water are on us. Bring your own lunch.
 
-**How do I get to Escalante, and where do I stay?** Escalante is a small town on Scenic Byway 12 in southern Utah, and you'll need a car to reach it. The nearest big airports are Las Vegas and Salt Lake City. By road it's about 315 miles from Las Vegas, 285 from Salt Lake City and 270 from Grand Junction, each four and a half to five hours of driving, and 120 miles from Kanab, about two and a half hours. Every hike starts and finishes in town. Lodging isn't part of our price. You book your own place to stay: there are lodges, motels, cabins and campgrounds in and around Escalante, and they fill up in spring and fall.
+**How do I get to Escalante, and where do I stay?** Escalante is a small town on Scenic Byway 12 in southern Utah, and you'll need a car to reach it. The nearest big airports are Las Vegas and Salt Lake City. By road it's about 315 miles from Las Vegas, 285 from Salt Lake City and 270 from Grand Junction, each four and a half to five hours of driving, and 120 miles from Kanab, about two and a half hours. Every hike starts and finishes in town. Lodging isn't part of our price. You book your own place to stay: there are lodges, motels, cabins and campgrounds in and around Escalante, and they fill up in spring and fall. A few places to start with: the Canyon Country Lodge , where we meet each morning; the Escalante Entrada Lodge and the Escalante Canyon Inn (formerly the Circle D), both on Main Street; and Slot Canyons Inn , a bed and breakfast.
 
 **What does it cost to cancel?** Our day tour terms apply. Cancel 30 days or more before your hike and the fee is 15%, or you can take a credit toward a future tour. From 11 to 30 days out it's 25%, from 10 days to 48 hours it's 35%, and inside 48 hours or for a no-show it's 100%. The full wording is on our policies page .
 

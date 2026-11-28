@@ -108,6 +108,8 @@ figure figcaption{font-size:.88rem;color:var(--grey);margin-top:6px}
 .ribbon,.signup .ph{background:var(--red)}
 .media figure,.media .vid,.strip figure,.hikes a.ph{background:var(--tan)}
 
+.ways-note{margin:16px 0 0;max-width:72ch}
+
 /* preview only: numbered open-question marks and the list they point to */
 a.ph-mark{text-decoration:none;font-size:.86em;white-space:nowrap;padding:0 1px}
 a.ph-mark:hover,a.ph-mark:focus{text-decoration:underline}
