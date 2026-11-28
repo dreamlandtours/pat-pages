@@ -8,11 +8,11 @@ The Cosmic Ashtray is a guided day hike near Escalante in southern Utah. We walk
 
 ## Facts
 - Distance: 8 to 9 miles round trip
-- The day: About 9 hours from Escalante, drive included
+- Length of the day: About 9 hours from Escalante, drive included
 - Underfoot: Bare slickrock and soft sand, no trail
 - Shade and water: None once we leave the trucks
-- Starts in: Escalante, Utah
-- Group: Ten guests at most, with two guides
+- Meeting town: Escalante, Utah
+- Group size: Ten guests at most, with two guides
 - Kind of day: Challenging. A full, active day.
 
 ## Price

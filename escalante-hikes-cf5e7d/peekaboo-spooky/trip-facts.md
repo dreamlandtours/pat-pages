@@ -8,11 +8,11 @@ Peekaboo and Spooky are two slot canyons at Dry Fork, down Hole-in-the-Rock Road
 
 ## Facts
 - Distance: 4 to 6 miles
-- The day: About 6 hours
+- Length of the day: About 6 hours
 - Underfoot: Sand, slickrock and tight slots, with a 12-foot scramble into Peekaboo
 - Tight spots: Spooky narrows to about 10 inches. Ask us if that worries you.
-- Starts in: Escalante, Utah
-- Group: Ten guests at most, with two guides
+- Meeting town: Escalante, Utah
+- Group size: Ten guests at most, with two guides
 - Kind of day: A lighter day. Still physical.
 
 ## Price

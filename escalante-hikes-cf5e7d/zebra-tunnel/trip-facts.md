@@ -8,11 +8,11 @@ Zebra and Tunnel are two slot canyons near Escalante in southern Utah. Our guide
 
 ## Facts
 - Distance: 7 miles
-- The day: About 6 hours
+- Length of the day: About 6 hours
 - Underfoot: Sand, slickrock and narrow slots
 - Water: The slots often hold water. Expect wet feet, sometimes waist deep or more, and cold.
-- Starts in: Escalante, Utah
-- Group: Ten guests at most, with two guides
+- Meeting town: Escalante, Utah
+- Group size: Ten guests at most, with two guides
 - Kind of day: A lighter day. Still physical.
 
 ## Price
