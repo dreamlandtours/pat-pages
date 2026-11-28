@@ -514,9 +514,9 @@ function plan(s){var r=[],m=s.m,mo=ans.month,goal=ans.goal||[],Lv=s.L;
  r.sort(function(a,b){return a.p-b.p});return r;}
 
 var VER={
- solo:{cls:'b-solo',h:"Based on your answers, you could do this on your own.",lead:function(s){return "It sounds like you have what this hike asks for. The plan below covers what to get right on the day."}},
- close:{cls:'b-close',h:"Based on your answers, you could do this on your own, with some homework.",lead:function(s){var k=weak(s);return "It sounds like you could hike The Wave on your own once you sort out "+k.w+"."+(has('kids')?" Call Dreamland at 801-251-6036 if you'd like to talk it through.":" If you can't before your date, a guide can help with "+(k.n>1?'both':'that')+"."+fitNote(k))}},
- notready:{cls:'b-guide',h:"Based on your answers, solo would be a nail-biter. A guide would make it a great day.",lead:function(s){var k=weak(s);return "It sounds like "+k.w+" would make this a hard day on your own."+(has('kids')?" Work on "+(k.n>1?'them':'it')+" first with the plan below, and call Dreamland at 801-251-6036 if you'd like to talk it through.":" A guide can help with "+(k.n>1?'both':'that')+", or you can work on "+(k.n>1?'them':'it')+" first with the plan below."+fitNote(k))}}
+ solo:{cls:'b-solo',h:"Based on your answers, hiking The Wave without a guide sounds like a viable option for you.",lead:function(s){return "It sounds like you're well prepared for what this hike asks for. The plan below covers what to get right on the day."}},
+ close:{cls:'b-close',h:"Based on your answers, you could likely hike The Wave without a guide, after some homework.",lead:function(s){var k=weak(s);return "It sounds like going without a guide could likely work for you once you sort out "+k.w+"."+(has('kids')?" Call Dreamland at 801-251-6036 if you'd like to talk it through.":" If you can't before your date, a guide can help with "+(k.n>1?'both':'that')+"."+fitNote(k))}},
+ notready:{cls:'b-guide',h:"Based on your answers, going without a guide would likely be a nail-biter. A guide would make it a great day.",lead:function(s){var k=weak(s);return "It sounds like "+k.w+" would likely make this a hard day without a guide."+(has('kids')?" Work on "+(k.n>1?'them':'it')+" first with the plan below, and call Dreamland at 801-251-6036 if you'd like to talk it through.":" A guide can help with "+(k.n>1?'both':'that')+", or you can work on "+(k.n>1?'them':'it')+" first with the plan below."+fitNote(k))}}
 };
 var PERMIT={
  new:"<b>First, the permit.</b> Nobody hikes The Wave without one. The BLM gives out 64 a day by lottery: you can enter online four months ahead, or on your phone two days ahead while you're near Kanab or Page. Fewer than 1 in 10 applicants win. Entering costs $6, and winners pay $7 per person.",
@@ -537,7 +537,7 @@ function showResult(s){LAST=s;var V=VER[s.tier];
  document.getElementById('quizSec').style.display='none';document.getElementById('bar').style.width='100%';
  var rs=document.getElementById('resultSec');rs.style.display='block';var h='';
  if(ans.permit!=='have')h+='<div class="permitbox fade"><p>'+PERMIT[ans.permit]+'</p><p>'+DAILY.replace("You enter the daily lottery on your phone two days ahead while you're near Kanab or Page, and winners","Daily lottery winners")+'</p><a href="https://dreamlandtours.net/permits/" target="_blank" rel="noopener">How the permit lotteries work</a></div>';
- h+='<div class="assess fade"><div class="band '+V.cls+'"><span>Your result</span><span>Wave Ready</span></div><div class="body"><h2>'+((s.tier==='notready'&&has('kids'))?"Based on your answers, solo would be a nail-biter.":V.h)+'</h2><p class="lead">'+esc(V.lead(s))+'</p>'+
+ h+='<div class="assess fade"><div class="band '+V.cls+'"><span>Your result</span><span>Wave Ready</span></div><div class="body"><h2>'+((s.tier==='notready'&&has('kids'))?"Based on your answers, going without a guide would likely be a nail-biter.":V.h)+'</h2><p class="lead">'+esc(V.lead(s))+'</p>'+
   '<p class="caveat">This is a reading of your answers, not a promise. Conditions on the day decide: check the forecast and the road the night before, and turn back if anything feels wrong.</p></div></div>';
  h+='<div class="nextbox"><span>Your next step</span><p>'+esc(nextAction(s))+'</p></div>';
  var items=plan(s);

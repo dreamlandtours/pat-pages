@@ -90,7 +90,7 @@ nav.jump a{font-size:.8rem;background:var(--paper-2);color:var(--ink-2);text-dec
 
 <section id="map">
  <h2><span class="n">B</span>How the sequences fire</h2>
- <p>On quiz completion + email capture, Kit gets the subscriber with these fields/tags: <code>wave_tier</code> (solo / close / notready), <code>wave_permit</code> (have / trying / stuck / new), <code>wave_permit_month</code> (if they hold one), <code>wave_goal</code>, the five domain scores, and <code>first_name</code>. Two axes drive everything — <b>readiness</b> and <b>permit status</b> — so a not-ready hiker who already holds a September permit gets a different journey than a hiker ready to go solo still in the lottery. That drives the branch:</p>
+ <p>On quiz completion + email capture, Kit gets the subscriber with these fields/tags: <code>wave_tier</code> (solo / close / notready), <code>wave_permit</code> (have / trying / stuck / new), <code>wave_permit_month</code> (if they hold one), <code>wave_goal</code>, the five domain scores, and <code>first_name</code>. Two axes drive everything — <b>readiness</b> and <b>permit status</b> — so a not-ready hiker who already holds a September permit gets a different journey than a hiker likely ready to go without a guide who is still in the lottery. That drives the branch:</p>
  <table>
   <tr><th>Trigger</th><th>Sequence</th></tr>
   <tr><td>Everyone, on signup</td><td><b>Email 0</b> — deliver the pack list and the 8-week training plan</td></tr>
@@ -146,7 +146,7 @@ nav.jump a{font-size:.8rem;background:var(--paper-2);color:var(--ink-2);text-dec
   <p class="pre">Preview: A pattern worth knowing before you go.</p>
   <div class="body">
       <p>Four people have died at The Wave in July heat since 2013: a couple aged 70 and 69 in July 2013, a 27-year-old hiker who lost the trail on the walk back that same month, and a 49-year-old hiker in July 2018 who still had water with him.</p>
-   <p>See the thread? Most happened on the way <b>out</b>, when heat and losing the route stacked up together. Carrying water isn't enough if you get turned around in 100°F with no shade. That's the exact failure a guide is trained to prevent — and it's the failure your plan is built to help you avoid solo, too.</p>
+   <p>See the thread? Most happened on the way <b>out</b>, when heat and losing the route stacked up together. Carrying water isn't enough if you get turned around in 100°F with no shade. That's the exact failure a guide is trained to prevent — and it's the failure your plan is built to help you avoid without a guide, too.</p>
    <p><a class="cta" href="../#trust">Read the full safety context</a></p>
    <p class="sig">— Wave Ready</p>
   </div>
@@ -182,13 +182,13 @@ nav.jump a{font-size:.8rem;background:var(--paper-2);color:var(--ink-2);text-dec
 </section>
 
 <section id="b">
- <div class="track"><div class="th"><h3>Track B — Solo playbook</h3><span class="trig">fires when <code>wave_tier = solo</code></span></div></div>
+ <div class="track"><div class="th"><h3>Track B — Without-a-guide playbook</h3><span class="trig">fires when <code>wave_tier = solo</code></span></div></div>
 
  <div class="email"><div class="meta"><span class="when">Day 1</span></div>
   <div class="subj">Subject: Going on your own: the short version</div>
   <p class="pre">Preview: Five things to get right on the day.</p>
   <div class="body">
-   <p>Hi {{first_name}}, based on your answers you could hike The Wave on your own. Here's the short version of doing it right:</p>
+   <p>Hi {{first_name}}, based on your answers, hiking The Wave without a guide sounds like a viable option for you. Here's the short version of doing it right:</p>
    <ol>
     <li>Enter <b>both</b> lotteries — the advance one (~4 months out) and the daily geofence one (2 days before).</li>
     <li>Study the BLM's route map and photo guide that come with your permit, and save its GPS points in an offline map app. Routes on third-party apps have led people astray.</li>
@@ -202,7 +202,7 @@ nav.jump a{font-size:.8rem;background:var(--paper-2);color:var(--ink-2);text-dec
  </div>
 
  <div class="email"><div class="meta"><span class="when">Day 4</span></div>
-  <div class="subj">Subject: The stuff most solo hikers walk right past</div>
+  <div class="subj">Subject: The spots most hikers without a guide walk right past</div>
   <p class="pre">Preview: Melody Arch, the Second Wave, and 190 million years of story.</p>
   <div class="body">
    <p>You'll get the famous shot. But the Wave rewards people who know where to look:</p>
@@ -218,7 +218,7 @@ nav.jump a{font-size:.8rem;background:var(--paper-2);color:var(--ink-2);text-dec
 
  <div class="email"><div class="meta"><span class="when">Day 8</span></div>
   <div class="subj">Subject: When you want more than the checklist</div>
-  <p class="pre">Preview: The corners that are hard to do solo.</p>
+  <p class="pre">Preview: The corners that are hard to reach without a guide.</p>
   <div class="body">
    <p>You don't need a guide for the Wave. A couple of other places out here are easier with a local:</p>
    <p><b>White Pocket</b> (no permit, but a serious deep-sand drive) and the <b>Sandstone Teepees</b> (off-trail, almost nobody out there). And if you want the geology, botany and history read to you while you walk — that's what the interpretation is for.</p>
@@ -316,7 +316,7 @@ nav.jump a{font-size:.8rem;background:var(--paper-2);color:var(--ink-2);text-dec
   <div class="body">
    <p>Hi {{first_name}} — congratulations. A permit for {{wave_permit_month}} is the part most people never get. Now the job is to be ready for it.</p>
    <p>Based on your check ({{wave_tier}}), spend the next few weeks here: study the route (there's no trail — you match landmark photos), dial your fitness for ~6 miles of sand and slickrock, sort your gear and water, and prep for exactly what {{wave_permit_month}} throws at you: heat, cold, or storms. Your month's warnings are below.</p>
-   <p>If your result said solo would be a nail-biter, use the time you have to close the gap, or book a guide for your date so the day is a good one either way.</p>
+   <p>If your result said going without a guide would likely be a nail-biter, use the time you have to close the gap, or book a guide for your date so the day is a good one either way.</p>
    <p><a class="cta" href="#">Take the quiz again for your month</a></p>
    <p class="sig">— Wave Ready</p>
   </div>
