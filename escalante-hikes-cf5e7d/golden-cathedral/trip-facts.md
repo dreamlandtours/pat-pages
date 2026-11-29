@@ -24,7 +24,7 @@ The Golden Cathedral is a guided day hike in the Escalante canyons of southern U
 ## Who it suits
 - About 10 miles on slickrock, sand and river cobbles. The day opens with a steep slickrock descent off the Egypt bench and a long walk straight across the open plateau. That same slope is your climb out at the end, when your legs are tired.
 - You'll wade the Escalante River at the mouth of Neon Canyon, and again on the way back. It's a wade, not a swim: feet and shins mostly, sometimes up to your thighs. In spring and late fall that water is cold.
-- It isn't technical. No ropes and no swimming. The canyoneers you may see rappelling into the Cathedral come in from above; we walk the canyon floor to the pool.
+- You don't need canyoneering skills, and there's no swimming. The canyoneers you may see rappelling into the Cathedral come in from above; we walk the canyon floor to the pool.
 - There are no facilities once we leave the trucks, and it's a long way from anywhere.
 - With the cold water and the miles, it's a day for adults and strong older teens.
 
@@ -37,7 +37,7 @@ The Golden Cathedral is a guided day hike in the Escalante canyons of southern U
 ## Questions
 **How deep is the river on the Golden Cathedral hike?** Usually somewhere between ankle and thigh deep. The crossing is a wade, not a swim, so it's mostly feet and shins that get wet. The Escalante can rise with rain, and cold water plus cold air is no joke, so your guides decide on the day whether the river is safe to cross.
 
-**Do I need ropes or canyoneering skills?** No. The deep water at the Cathedral is where canyoneers rappel in from above. Coming in on foot the way we do, you walk the canyon floor to the pool at the base of the alcove.
+**Do I need canyoneering skills?** No. The deep water at the Cathedral is where canyoneers rappel in from above. Coming in on foot the way we do, you walk the canyon floor to the pool at the base of the alcove.
 
 **How hard is the Golden Cathedral hike?** It's strenuous: about 10 miles, a steep slickrock descent and climb, a cold river wade each way, and a 10 to 12 hour day from Escalante. It's one of our toughest Escalante days, a notch harder than the Cosmic Ashtray.
 

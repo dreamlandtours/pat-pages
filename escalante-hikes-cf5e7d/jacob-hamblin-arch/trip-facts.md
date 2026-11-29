@@ -23,7 +23,7 @@ Jacob Hamblin Arch is a guided day hike into Coyote Gulch, a side canyon of the 
 
 ## Who it suits
 - Twelve miles round trip on hardy terrain. This is the longest walk of our five Escalante days.
-- The route is non-technical: no ropes and no climbing.
+- The route is non-technical.
 - In the gulch itself, expect to walk in the creek. Your shoes will get wet.
 - The trailhead is about 75 minutes from Escalante.
 
