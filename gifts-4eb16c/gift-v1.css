@@ -253,7 +253,7 @@ body.printpage{background:var(--tan)}
 .sheet .half{position:relative;display:grid;place-content:center;justify-items:center;text-align:center;padding:5% 9%}
 .sheet .half.outside{transform:rotate(180deg);border-bottom:1px dashed var(--tan)}
 .sheet .foldnote{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font:700 7pt/1 Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--tan);background:#fff;width:max-content;margin:0 auto;padding:0 8px}
-.sheet img.badge{width:min(1.7in,20vw);height:auto;margin:0 auto min(.22in,2.6vw)}
+.sheet img.cardbadge{width:min(1.7in,20vw);height:auto;margin:0 auto min(.22in,2.6vw)}
 .sheet .for{font:700 min(10pt,1.6vw)/1.3 Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin:0 0 min(.08in,1vw)}
 .sheet h1{font:700 min(46pt,7.4vw)/1 var(--display);color:var(--red);margin:0 0 min(.12in,1.4vw)}
 .sheet .sub{font:600 min(17pt,2.8vw)/1.2 var(--display);letter-spacing:.03em;margin:0}
@@ -266,5 +266,5 @@ body.printpage{background:var(--tan)}
   body.printpage{background:#fff}
   .printbar,.sitehead,.foot{display:none!important}
   .sheet{width:8.5in;height:11in;max-width:none;margin:0;box-shadow:none;aspect-ratio:auto}
-  .sheet img.badge{width:1.7in}.sheet .for{font-size:10pt}.sheet h1{font-size:46pt}.sheet .sub{font-size:17pt}.sheet .qr{width:2.7in}.sheet .scan{font-size:26pt}.sheet .small{font-size:10.5pt}
+  .sheet img.cardbadge{width:1.7in}.sheet .for{font-size:10pt}.sheet h1{font-size:46pt}.sheet .sub{font-size:17pt}.sheet .qr{width:2.7in}.sheet .scan{font-size:26pt}.sheet .small{font-size:10.5pt}
 }
