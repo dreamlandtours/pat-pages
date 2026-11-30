@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A gift from Dreamland Safari Tours</title>
+<meta name="description" content="Someone sent you a gift from Dreamland Safari Tours in Kanab, Utah. Open it to see where you're going.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#C6B38E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dreamland Safari Tours">
+<meta property="og:title" content="You have a gift from Dreamland Safari Tours">
+<meta property="og:description" content="Open it to see where you're going.">
+<meta property="og:image" content="https://dreamlandtours.github.io/pat-pages/gifts-4eb16c/img/og-gift.jpg">
+<link rel="icon" type="image/png" href="../shell/img/dreamland-badge.png">
+<link rel="preload" href="../shell/fonts/YanoneKaffeesatz-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../shell/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shell/shell.css">
+<link rel="stylesheet" href="../gift-v1.css?v=cae2663a">
+</head>
+<body class="reveal locked">
+
+<div class="previewbar" id="previewbar" hidden></div>
+
+<!-- No gift in the link -->
+<section class="lost" id="lost" hidden>
+  <img src="../shell/img/dreamland-badge.png" alt="Dreamland Safari Tours" width="96" height="96">
+  <h1>This gift link is incomplete</h1>
+  <p>Part of the link is missing, so we can't open your gift. Ask the person who sent it to copy the whole link and send it again.</p>
+  <p><a class="btn" href="../">See Dreamland gifts</a></p>
+</section>
+
+<!-- Sealed until the day the giver chose -->
+<section class="sealed" id="sealed" hidden>
+  <div class="sealcard">
+    <img class="seal" src="../shell/img/dreamland-badge.png" alt="Dreamland Safari Tours" width="120" height="120">
+    <p class="eyebrow" id="sealFor"></p>
+    <h1 id="sealTitle"></h1>
+    <p class="sealdate" id="sealDate"></p>
+    <div class="countdown" id="countdown" aria-live="off">
+      <div><b id="cdD">0</b><span>days</span></div>
+      <div><b id="cdH">0</b><span>hours</span></div>
+      <div><b id="cdM">0</b><span>minutes</span></div>
+      <div><b id="cdS">0</b><span>seconds</span></div>
+    </div>
+    <p class="sealnote">Keep this link. Come back when the clock runs out.</p>
+  </div>
+</section>
+
+<main id="gift" hidden>
+
+  <!-- 1. The sand -->
+  <section class="stage" id="stage" aria-label="Your gift">
+    <img class="stage-img" id="heroImg" alt="">
+    <canvas class="sand" id="sand" aria-hidden="true"></canvas>
+    <canvas class="grains" id="grains" aria-hidden="true"></canvas>
+
+    <div class="tag" id="tag">
+      <img src="../shell/img/dreamland-badge.png" alt="Dreamland Safari Tours" width="54" height="54">
+      <p class="eyebrow" id="tagFor"></p>
+      <h1 id="tagLine"></h1>
+    </div>
+
+    <div class="hint" id="hint">
+      <span class="finger" aria-hidden="true"></span>
+      <p id="hintText">Brush away the sand to see where.</p>
+      <button type="button" class="skip" id="skip">Or tap here to see it</button>
+    </div>
+
+    <div class="place" id="place" hidden>
+      <p class="eyebrow" id="placeEyebrow"></p>
+      <h2 id="placeName"></h2>
+      <p class="where" id="placeWhere"></p>
+      <p class="gave" id="placeGave"></p>
+      <a class="btn" href="#story" id="placeGo"></a>
+    </div>
+  </section>
+
+  <!-- 2. The note -->
+  <section class="note" id="note" hidden>
+    <div class="notecard">
+      <p class="eyebrow" id="noteFrom"></p>
+      <blockquote id="noteText"></blockquote>
+    </div>
+  </section>
+
+  <!-- 3. The day -->
+  <section class="story" id="story">
+    <h2 id="storyTitle"></h2>
+    <p class="storylede" id="storyLede"></p>
+    <div class="trail" id="trail">
+      <span class="trail-line" aria-hidden="true"><i id="trailFill"></i></span>
+      <div id="beats"></div>
+    </div>
+  </section>
+
+  <!-- 4. The gift itself -->
+  <section class="yours" id="yours">
+    <h2 id="yoursTitle"></h2>
+    <div class="pass" id="pass">
+      <div class="pass-top">
+        <img src="../shell/img/dreamland-badge.png" alt="" width="64" height="64">
+        <div>
+          <p class="eyebrow">Dreamland Safari Tours gift</p>
+          <p class="pass-name" id="passName"></p>
+          <p class="pass-who" id="passWho"></p>
+        </div>
+      </div>
+      <div class="pass-cut" aria-hidden="true"></div>
+      <div class="pass-bottom">
+        <div class="pass-cell">
+          <span>Gift code</span>
+          <button type="button" class="code" id="passCode" title="Copy the gift code"></button>
+        </div>
+        <div class="pass-cell">
+          <span>Worth</span>
+          <b id="passWorth"></b>
+        </div>
+        <div class="pass-cell">
+          <span>Good until</span>
+          <b id="passUntil"></b>
+        </div>
+      </div>
+      <p class="pass-sample" id="passSample" hidden>Sample gift for preview. It has no value and can't be used to book.</p>
+    </div>
+
+    <h3 id="howTitle">How to use your Dreamland gift</h3>
+    <ol class="how" id="how"></ol>
+    <div class="cta">
+      <a class="btn" id="bookBtn" href="#" target="_blank" rel="noopener"></a>
+      <button type="button" class="btn ghost" id="thanksBtn"></button>
+    </div>
+    <p class="fine" id="fine"></p>
+  </section>
+
+  <!-- 5. Somewhere else -->
+  <section class="else" id="else">
+    <h2 id="elseTitle">Would you rather see a different part of Dreamland?</h2>
+    <p id="elseText"></p>
+    <p><a class="btn ghost" href="https://dreamlandtours.net/all-tours/" target="_blank" rel="noopener">See all Dreamland tours</a></p>
+  </section>
+
+</main>
+
+<footer class="foot" id="foot" hidden>
+  <div class="wrap">
+    <p class="ask">Questions about your gift? Call us at <a href="tel:+18012516036">(801) 251-6036</a> or write to <a href="mailto:hello@dreamlandtours.net">hello@dreamlandtours.net</a>.</p>
+    <p>Dreamland Safari Tours &middot; 406 E 300 S, Kanab, Utah 84741 &middot; <a href="https://dreamlandtours.net/">dreamlandtours.net</a></p>
+    <p class="small">Photos: Sunny Stroeer and the Dreamland team.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../gifts.js?v=cae2663a"></script>
+<script src="../open.js?v=cae2663a"></script>
+</body>
+</html>
