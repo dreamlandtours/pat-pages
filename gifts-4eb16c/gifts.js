@@ -1,6 +1,8 @@
 /* Dreamland gifts: every fact, price and line of story text for the gift pages lives here.
    The source of each statement is listed in BUILD.md (Dreamland AI COMMAND, projects/2026-W48-gift-reveal).
-   Prices are per adult, before tax and fees. feeRate adds sales tax and land use fees to the gift amount.
+   Prices are per adult, before tax and fees. feeRate adds sales tax and land use fees to the gift amount, and
+   surcharge adds the flat amount Peek charges per person on that tour (fuel surcharge; on Toroweap also the park passes).
+   Checked against Peek totals on 2026-11-30: White Pocket $260.22, Peekaboo $135.63, Toroweap $292.51 per adult.
    A gift for a named tour is honored as that tour, for the people it was bought for, for validMonths, even if the price rises
    (Sunny, 2026-11-30). No gift includes lunch, and the gift pages do not mention lunch (Sunny, 2026-11-30). */
 window.DG = {
@@ -18,6 +20,7 @@ window.DG = {
       kind: 'Full-day tour from Kanab, Utah',
       where: 'Vermilion Cliffs National Monument, Arizona',
       price: 229,
+      surcharge: 5,
       maxGuests: 6,
       url: 'https://dreamlandtours.net/day-tours/paria-canyon-vermilion-cliffs/white-pocket/',
       bookLabel: 'Pick your date',
@@ -47,6 +50,7 @@ window.DG = {
       kind: 'Half-day tour from Kanab, Utah',
       where: 'Near Kanab, Utah',
       price: 119,
+      surcharge: 3,
       maxGuests: 6,
       url: 'https://dreamlandtours.net/day-tours/kanab/peekaboo-slot-canyon/',
       bookLabel: 'Pick your date',
@@ -75,6 +79,7 @@ window.DG = {
       kind: 'Full-day tour from Kanab, Utah',
       where: 'Grand Canyon National Park, Arizona',
       price: 249,
+      surcharge: 15,
       maxGuests: 6,
       url: 'https://dreamlandtours.net/day-tours/grand-canyon/toroweap-tuweep-viewpoint/',
       bookLabel: 'Pick your date',
@@ -169,11 +174,11 @@ window.DG = {
   DG.numWord = function (n) { return NUM[n] || String(n); };
   DG.money = function (n) { return '$' + Number(n).toLocaleString('en-US', { maximumFractionDigits: 0 }); };
 
-  /* Gift amount for a tour: price times guests, plus tax and fees, rounded up to the next $5. */
+  /* Gift amount for a tour: price times guests, plus tax, fees and the per-person surcharge, rounded up to the next $5. */
   DG.amountFor = function (id, guests, withFees) {
     var g = DG.gifts[id];
-    var a = g.price * guests * (withFees ? 1 + DG.feeRate : 1);
-    return Math.ceil(a / 5) * 5;
+    var a = g.price * guests * (withFees ? 1 + DG.feeRate : 1) + (withFees ? (g.surcharge || 0) * guests : 0);
+    return Math.ceil(a / 5 - 1e-9) * 5;
   };
 
   /* A gift travels inside its link, after the # sign, so no name or note is ever sent to a server. */
