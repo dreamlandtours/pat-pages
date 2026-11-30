@@ -86,11 +86,24 @@
   $('passUntil').textContent = o.i ? DG.validUntil(o.i) : '36 months';
   $('passSample').hidden = !sample;
 
-  $('how').innerHTML = (g.how || []).map(function (s) { return '<li>' + s + '</li>'; }).join('');
+  var worth = $('passWorth').textContent;
+  var lock = o.t === 'any' ? '' : DG.lockName(g) + (fw ? ' ' + fw : '');
+  var how = (g.how || []).slice();
+  if (lock) {
+    $('passLock').hidden = false;
+    $('passLock').textContent = 'Covers ' + lock + (o.i ? ' until ' + DG.validUntil(o.i) : ' for 36 months') + ', even if our prices go up.';
+    how.splice(2, 0, 'Has our price gone up since your gift was bought? Call us at ' + DG.phone + ' to book, and your gift still covers ' + lock + '.');
+  }
+  $('how').innerHTML = how.map(function (s) { return '<li>' + s + '</li>'; }).join('');
   var book = $('bookBtn');
   book.href = g.url || DG.allTours;
   book.textContent = g.bookLabel || 'Pick your date';
-  $('fine').textContent = 'Your gift is a Dreamland Safari Tours gift card. It is good for 36 months from the day it was bought, on any Dreamland tour or package.';
+  var card = 'Your gift is a Dreamland Safari Tours gift card' + (worth ? ' worth ' + worth : '') + '. ';
+  $('fine').textContent = lock
+    ? card + (o.i ? 'Until ' + DG.validUntil(o.i) : 'For 36 months from the day it is bought') + ' it covers ' + lock +
+      (o.f ? ', sales tax and fees included' : '') + ', even if our prices go up.' + (o.f ? '' : ' Sales tax and fees are paid when you book.') +
+      ' You can also put the ' + (worth || 'amount') + ' toward any other Dreamland tour or package.'
+    : card + 'It is good ' + (o.i ? 'until ' + DG.validUntil(o.i) : 'for 36 months from the day it is bought') + ' on any Dreamland tour or package.';
   $('elseText').textContent = g.elseText || ('Your gift is good for any Dreamland tour. If ' + g.name + ' isn’t the day you want, put it toward a different one.');
   if (o.t === 'any') $('else').hidden = true;
 

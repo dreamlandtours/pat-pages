@@ -46,8 +46,8 @@
     var people = st.n === 1 ? 'one adult' : DG.numWord(st.n) + ' adults';
     $('amountNote').textContent = any
       ? 'They can put it toward any Dreamland tour or package.'
-      : (g.amountNote || 'Covers {people} on the {name} tour at today’s price').replace('{people}', people).replace('{name}', g.name) +
-        (st.fees ? ', sales tax and fees included.' : '. Sales tax and fees are paid when they book.');
+      : 'Covers ' + DG.lockName(g) + ' for ' + people + (st.fees ? ', sales tax and fees included' : '') +
+        '. We honor that for ' + DG.validMonths + ' months, even if our prices go up.' + (st.fees ? '' : ' Sales tax and fees are paid when they book.');
     $('ready').hidden = true;
   }
 
@@ -72,7 +72,7 @@
   /* ---------- step 5: the link ---------- */
   function gift(sample) {
     var o = { v: 1, t: st.t, to: $('to').value.trim(), fr: $('fr').value.trim(), a: amount(), i: iso(new Date()) };
-    if (st.t !== 'any') o.n = st.n;
+    if (st.t !== 'any') { o.n = st.n; if (st.fees) o.f = 1; }
     if (note.value.trim()) o.m = note.value.trim();
     if (st.mode === 'date' && $('date').value) o.d = $('date').value;
     if (sample) o.s = 1; else o.c = $('code').value.trim().toUpperCase();

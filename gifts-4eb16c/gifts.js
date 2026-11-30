@@ -1,6 +1,8 @@
 /* Dreamland gifts: every fact, price and line of story text for the gift pages lives here.
    The source of each statement is listed in BUILD.md (Dreamland AI COMMAND, projects/2026-W48-gift-reveal).
-   Prices are per adult, before tax and fees. feeRate adds sales tax and land use fees to the gift amount. */
+   Prices are per adult, before tax and fees. feeRate adds sales tax and land use fees to the gift amount.
+   A gift for a named tour is honored as that tour, for the people it was bought for, for validMonths, even if the price rises
+   (Sunny, 2026-11-30). No gift includes lunch, and the gift pages do not mention lunch (Sunny, 2026-11-30). */
 window.DG = {
   phone: '(801) 251-6036',
   tel: '+18012516036',
@@ -30,7 +32,7 @@ window.DG = {
       story: [
         { k: '8:00 am', h: 'Your guide picks you up in Kanab', p: 'We pick you up at your hotel, vacation rental or RV park in Kanab, Utah, and leave town at 8. The drive takes two to two and a half hours. On our preferred route we stop to look for California condors. The last ten miles are deep sand, on roads nobody maintains.', img: 'sand-road', tall: 1, alt: 'Tire tracks run through deep red sand toward the horizon' },
         { k: 'When you get there', h: 'You walk out onto the rock', p: 'There is no way to see White Pocket from the truck. You walk about 250 yards across soft sand, and then you are standing on it. There is no marked trail from here on.', img: 'wp-walk', alt: 'A hiker walks across swirled red sandstone toward a glowing orange wall at White Pocket' },
-        { k: 'Midday', h: 'Three and a half hours to wander', p: 'You spend three and a half to four hours at White Pocket, hiking and eating lunch. Take the easier routes, or scramble to the tops of the buttes. On most days there are only a handful of cars at the trailhead.', img: 'wp-brain', alt: 'Three hikers cross a wide field of white, cracked sandstone, seen from above' },
+        { k: 'Midday', h: 'Three and a half hours to wander', p: 'You spend three and a half to four hours at White Pocket. Take the easier routes, or scramble to the tops of the buttes. On most days there are only a handful of cars at the trailhead.', img: 'wp-brain', alt: 'Three hikers cross a wide field of white, cracked sandstone, seen from above' },
         { k: 'Look closely', h: 'Pools, swirls and a lot of photographs', p: 'Fairy shrimp, tadpoles and triops are often spotted in the pools. Your guide will show you some of the best angles for photographs.', img: 'wp-pool', alt: 'Clouds and red sandstone domes reflect in a still pool at White Pocket' },
         { k: 'Afternoon', h: 'The long way home', p: 'Depending on the weather, we may drive home through the north end of House Rock Valley, past the Vermilion Cliffs and the Cockscomb in the soft afternoon light. You are back in Kanab about nine hours after you left.', img: 'wp-top', alt: 'A guest stands with arms raised on top of a white sandstone dome at White Pocket' }
       ],
@@ -109,7 +111,7 @@ window.DG = {
       hero: 'es-hero', heroPos: '50% 50%',
       heroAlt: 'The opening of the Golden Cathedral and the striped cliff beyond reflect in the still pool',
       card: 'One of five guided day hikes out of Escalante, Utah. Two weeks in 2027.',
-      amountNote: 'Covers {people} for one hiking day of the Escalante Extravaganza at today’s price',
+      lockName: 'one hiking day of the Escalante Extravaganza',
       gave: 'A guided hiking day at the Escalante Extravaganza{for}.',
       go: 'See the five hikes',
       storyTitle: 'The five Escalante hikes your gift is good for',
@@ -124,7 +126,7 @@ window.DG = {
       how: [
         'Pick your hike and your date. The Extravaganza runs April 29 to May 3 and November 4 to 8, 2027.',
         'Enter your gift code when you check out, or call us at (801) 251-6036 and we’ll book it with you.',
-        'Meet your guides at the Canyon Country Lodge in Escalante, Utah. You book your own place to stay in Escalante and bring your own lunch.'
+        'Meet your guides at the Canyon Country Lodge in Escalante, Utah. You book your own place to stay in Escalante.'
       ],
       elseText: 'Your gift is good for any Dreamland tour. If the Escalante dates don’t suit you, put it toward a day out of Kanab.'
     },
@@ -192,7 +194,7 @@ window.DG = {
   };
   DG.fromHash = function () {
     var h = location.hash.replace(/^#/, '');
-    var demo = { demo: { t: 'wp', n: 2, to: 'Maya', fr: 'Alex', m: 'Happy birthday. Pack the good camera. I’m coming with you.', a: 0, s: 1 } };
+    var demo = { demo: { t: 'wp', n: 2, to: 'Maya', fr: 'Alex', m: 'Happy birthday. Pack the good camera. I’m coming with you.', a: 0, s: 1, f: 1 } };
     if (demo[h]) return demo[h];
     var m = /(?:^|&)g=([A-Za-z0-9_-]+)/.exec(h);
     return m ? DG.decode(m[1]) : null;
@@ -209,6 +211,8 @@ window.DG = {
     var d = new Date(Number(p[0]), Number(p[1]) - 1 + DG.validMonths, Number(p[2]));
     return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
   };
+  /* What a tour gift is honored as while it is valid, whatever the price is by then. */
+  DG.lockName = function (g) { return g.lockName || ('the ' + g.name + ' tour'); };
   DG.forWhom = function (o) {
     if (o.t === 'any' || !o.n) return '';
     return o.n === 1 ? 'for one' : 'for ' + DG.numWord(o.n);
