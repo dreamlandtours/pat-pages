@@ -1,0 +1,187 @@
+/* Escalante day hikes: additions to trip-v1.css for the hub, the five hike pages, the Extravaganza page
+   and the private trip page. Dreamland kit only. No dark mode.
+   esc-v2 (2026-12-12): the review with Karin of 2026-12-08. esc-v1.css stays in the folder for pages still in a cache.
+   When page text and this file change together after go-live, save it under a new name (esc-v3.css). */
+
+/* two ways to go: the same block on every Escalante page */
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:18px 0 0}
+.way{background:var(--panel);border-top:5px solid var(--red);padding:20px 22px 22px;display:flex;flex-direction:column}
+.way.alt{border-top-color:var(--green)}
+.way .k{font:700 .78rem/1.3 Lato,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green);margin:0 0 6px}
+.way h3{font:700 clamp(1.7rem,3vw,2.1rem)/1.05 var(--display);margin:0 0 8px;color:var(--ink)}
+.way ul{margin:16px 0 18px}
+.way-b{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.way-b .btn{flex:1 1 160px;margin:0}
+.way-b .btn.alt{flex-basis:100%}
+@media(max-width:760px){.ways{grid-template-columns:minmax(0,1fr)}}
+/* one card on its own (the Extravaganza page shows only the private card, the private page only the Extravaganza card):
+   name and bullets on the left, prices and buttons on the right */
+.ways.one{grid-template-columns:minmax(0,1fr)}
+@media(min-width:761px){
+  .ways.one .way{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:36px;grid-template-rows:auto auto 1fr;grid-template-areas:"h p" "u p" "u b"}
+  .ways.one .wh{grid-area:h}
+  .ways.one .wp{grid-area:p}
+  .ways.one ul{grid-area:u;margin-bottom:0}
+  .ways.one .way-b{grid-area:b;align-self:end;margin-top:16px}
+}
+
+/* the one price chart (review with Karin, 2026-12-08): three boxes with the same words on every page */
+.px{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 0}
+.px>div{background:#fff;border-top:3px solid var(--tan);padding:10px 12px 12px}
+.px p{margin:0}
+.px .l{font:700 .74rem/1.3 Lato,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.px .p{font:700 1.65rem/1.05 var(--display);color:var(--ink);margin-top:5px}
+.px .s{font:400 .84rem/1.35 Lato,sans-serif;color:var(--grey);margin-top:5px}
+.px-cap{font-size:.88rem;line-height:1.4;color:var(--grey);margin:9px 0 0;max-width:72ch}
+.px.big{gap:18px;margin-top:16px}
+.px.big>div{background:var(--panel);border-top-width:2px;padding:18px 22px 20px}
+.px.big .l{font:700 1.3rem/1.15 var(--display);letter-spacing:.9px}
+.px.big .p{font-size:2.6rem;margin-top:8px}
+.px.big .s{font-size:.95rem}
+.px.big+.px-cap{margin-top:14px;font-size:.95rem}
+@media(max-width:560px){
+  .px,.px.big{grid-template-columns:minmax(0,1fr);gap:6px}
+  .px>div,.px.big>div{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;align-items:baseline;padding:10px 12px}
+  .px .s{grid-column:1 / -1}
+  .px .p,.px.big .p{margin-top:0;font-size:1.65rem}
+  .px.big .l{font:700 .74rem/1.3 Lato,sans-serif;letter-spacing:.08em}
+}
+
+/* buttons (review with Karin, 2026-12-08): the label sits in the middle both ways; the outlined style (.ghost) belongs to the
+   phone number alone; a second, quieter action is a tan button (.alt); buttons side by side are the same size */
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.btn.alt{background:var(--tan);color:var(--ink)}
+.btn.alt:hover{background:var(--tan);filter:brightness(.93)}
+.tbl.dates td.act .btn{display:flex}
+@media(min-width:761px){
+  .band .cta{display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+  .band .cta .btn{white-space:nowrap}
+}
+
+/* the five days as cards */
+.hikes{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.hikes li{background:var(--panel);display:flex;flex-direction:column}
+.hikes a.ph{display:block;aspect-ratio:3/2;overflow:hidden;background:#4a3a30}
+.hikes a.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hikes .noph{aspect-ratio:3/2;background:var(--tan);display:flex;align-items:flex-end;padding:14px 16px;font:700 1.9rem/1 var(--display);color:var(--ink)}
+.hikes .b{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.hikes .k{font:700 .76rem/1.3 Lato,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green);margin:0 0 4px}
+.hikes h3{font:700 1.7rem/1.05 var(--display);margin:0 0 6px}
+.hikes h3 a{color:var(--ink);text-decoration:none}
+.hikes h3 a:hover{color:var(--red)}
+.hikes p{margin:0 0 10px;font-size:.98rem}
+.hikes .f{font-size:.9rem;color:var(--grey);margin:0 0 12px}
+.hikes .go{margin-top:auto;font:700 .84rem/1.3 Lato,sans-serif;text-transform:uppercase;color:var(--red);text-decoration:none}
+.hikes li.here{box-shadow:inset 0 0 0 2px var(--tan)}
+@media(max-width:900px){.hikes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hikes{grid-template-columns:minmax(0,1fr)}}
+
+/* the day by the clock reuses .days; week table on the Extravaganza page */
+.tbl.week td:first-child{white-space:nowrap;font-weight:700}
+/* kind of day: bold coloured text, not an outlined box, so it never reads as a button (review with Karin, 2026-12-08) */
+.tbl .big{font-weight:700;color:var(--red);white-space:nowrap}
+.tbl .slot{font-weight:700;color:var(--green);white-space:nowrap}
+
+/* fit check: five questions answered in the browser, nothing is sent anywhere */
+.fit{background:var(--panel);border-top:5px solid var(--green);padding:20px 22px 22px;max-width:78ch;margin:22px 0 0}
+.fit h3{margin:0 0 4px;font:700 1.8rem/1.05 var(--display);color:var(--ink)}
+.fit fieldset{border:0;border-top:1px solid var(--tan);margin:0;padding:12px 0}
+.fit legend{float:left;width:100%;font-weight:700;padding:0;margin:0 0 8px}
+.fit label{display:inline-flex;align-items:center;gap:7px;margin:0 16px 4px 0;cursor:pointer}
+.fit input{accent-color:#971A20;width:18px;height:18px}
+.fit .out{border-top:2px solid var(--tan);padding-top:14px;margin-top:4px}
+.fit .out p{margin:0 0 8px}
+.fit .out .v{font:700 1.6rem/1.1 var(--display);margin:0 0 6px}
+.fit .fine{font-size:.86rem;color:var(--grey);margin:10px 0 0}
+
+/* ask an assistant */
+.askai{background:var(--panel);border-left:5px solid var(--tan);padding:16px 20px;max-width:78ch;margin:26px 0 0}
+.askai h3{margin:0 0 6px;font:700 1.5rem/1.1 var(--display);color:var(--ink)}
+.askai p{margin:0 0 10px}
+.askai .row{display:flex;flex-wrap:wrap;gap:8px}
+.askai .row a{display:inline-block;padding:11px 14px;border:1px solid var(--tan);background:#fff;color:var(--ink);font:700 .86rem/1.2 Lato,sans-serif;text-decoration:none}
+.askai .row a:hover{border-color:var(--red);color:var(--red)}
+
+figure figcaption{font-size:.88rem;color:var(--grey);margin-top:6px}
+.strip{max-width:1100px;margin:30px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:10px}
+.strip figure{margin:0;overflow:hidden;background:#4a3a30}
+.strip img{width:100%;height:100%;object-fit:cover}
+.strip .w2{grid-column:span 2}
+.strip .h2{grid-row:span 2}
+@media(max-width:760px){.strip{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+.hero-bg{display:none}
+/* a hero that needs its height (the Cathedral's roof and the person below it): narrower than the page, taller than the wide crop */
+@media(min-width:621px){
+  .hero.below.tall{position:relative;overflow:hidden}
+  .hero.below.tall .hero-img{position:relative;z-index:1;width:min(100%,1040px);margin:0 auto;aspect-ratio:16/10;max-height:none}
+  /* the space beside the photo shows a blurred, enlarged copy of the same photo (the .hero-bg element); nothing is generated or retouched */
+  .hero.below.tall .hero-bg{display:block;position:absolute;left:-60px;right:-60px;top:-60px;height:calc(min(100vw,1040px)*.625 + 120px);
+    background-position:center;background-size:cover;background-repeat:no-repeat;filter:blur(26px) brightness(.82) saturate(1.05);clip-path:inset(60px)}
+  .hero.below.tall .hero-inner{position:relative;z-index:1}
+}
+
+/* a full-width hero that keeps a whole standing or climbing figure in frame on wide screens */
+@media(min-width:761px){.hero.below.full .hero-img{aspect-ratio:2.3/1;max-height:none}}
+
+/* Dreamland colours instead of black (Sunny, 2026-11-28): the title band under each top photo is cream with a red title,
+   the preview bar and placeholder chips are canyon red, and photo placeholders are tan. The footer stays the main site's dark brown. */
+.hero.below{background:var(--cream);color:var(--ink)}
+.hero.below .crumbs{text-shadow:none}
+.hero.below .crumbs a{color:var(--red)}
+.hero.below h1{color:var(--red);text-shadow:none}
+.hero.below .tag{color:var(--green);text-shadow:none}
+.hero.below .level{border-color:var(--tan)}
+.hero.below .level b{background:var(--tan);color:var(--ink)}
+.hero.below .level i{color:var(--ink);border-left-color:rgba(31,31,31,.3)}
+.ribbon,.signup .ph{background:var(--red)}
+.media figure,.media .vid,.strip figure,.hikes a.ph{background:var(--tan)}
+
+/* room between the two cards and the line for larger groups, and between the two short "ways" lines above the cards */
+.ways-note{margin:36px 0 0;max-width:72ch}
+#ways .intro{margin-bottom:6px}
+#ways .ways{margin-top:24px}
+
+/* where the hike is: the heading sits with its text, beside the map, not above the map (review with Karin, 2026-12-08) */
+.where{align-items:start}
+
+/* booking bar on every page and every width (Sunny, 2026-11-28: no scrolling to find how to book) */
+.bookbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);border-top:2px solid var(--tan);box-shadow:0 -4px 14px rgba(31,31,31,.12);
+  padding:10px max(20px,calc((100% - 1100px)/2 + 20px));align-items:center;justify-content:space-between;gap:16px}
+.bookbar .bb-t{font:700 1.4rem/1.1 var(--display);color:var(--ink)}
+.bookbar .bb-t small{display:block;font:400 .86rem/1.35 Lato,sans-serif;color:var(--grey);margin-top:2px}
+.bookbar .bb-b{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+.bookbar .btn{padding:12px 18px;white-space:nowrap;margin:0}
+body.trip{padding-bottom:80px}
+@media(max-width:760px){
+  .bookbar{padding:9px 12px}
+  .bookbar .bb-t{display:none}
+  .bookbar .bb-b{flex:1}
+  .bookbar .bb-b .btn{padding:12px 6px;font-size:.78rem;white-space:normal}
+  body.trip{padding-bottom:68px}
+}
+/* the page title sits on the top photo on wider screens, so nobody has to scroll to learn what the page is (Sunny, 2026-11-28).
+   A warm brown wash at the foot of the photo keeps the white type readable; phones keep the title just below the photo. */
+@media(min-width:761px){
+  .hero.below{position:relative}
+  .hero.below::after{display:block;content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(180deg,rgba(52,30,18,0) 42%,rgba(52,30,18,.38) 70%,rgba(52,30,18,.68) 100%)}
+  .hero.below .hero-inner{position:absolute;left:0;right:0;bottom:0;z-index:2;max-width:1100px;margin:0 auto;padding:0 20px 30px;color:#fff}
+  .hero.below .crumbs,.hero.below .crumbs a{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+  .hero.below h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  .hero.below .tag{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+  /* the whole photo and its title fit on the first screen, above the booking bar */
+  .hero.below .hero-img,.hero.below.full .hero-img{max-height:calc(100vh - 240px);min-height:380px}
+}
+
+/* preview only: numbered open-question marks and the list they point to */
+a.ph-mark{text-decoration:none;font-size:.86em;white-space:nowrap;padding:0 1px}
+a.ph-mark:hover,a.ph-mark:focus{text-decoration:underline}
+.oq{margin:10px 0 0;padding-left:26px}
+.oq li{margin:0 0 8px;max-width:72ch;scroll-margin-top:110px}
+.oq li:target{background:#f3e9dd;outline:6px solid #f3e9dd}

@@ -6,6 +6,6 @@
 - Jacob Hamblin Arch: 12 miles · about a 10 to 11 hour day. https://dreamlandtours.net/escalante/jacob-hamblin-arch/trip-facts.md
 - Zebra and Tunnel: 7 miles · about 6 hours. https://dreamlandtours.net/escalante/zebra-tunnel/trip-facts.md
 
-Escalante Extravaganza: five guided day hikes in five days, spring and fall, from $269 per person per day ($269 or $299 for one or two days).
-Private trips: three to five days, per group of up to five, $1,625, $1,595 or $1,575 per day.
+Escalante Extravaganza: 5 guided day hikes in 5 days, spring and fall, from $269 per person per day ($269 or $299 for one or two days).
+Private trips: 3 to 5 days, per group of up to 5, $1,625, $1,595 or $1,575 per day.
 Phone (801) 251-6036. Do not state dates or availability; send people to the pages.
