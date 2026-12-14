@@ -1,10 +1,13 @@
 /* Escalante day hikes: additions to trip-v1.css for the hub, the five hike pages, the Extravaganza page
    and the private trip page. Dreamland kit only. No dark mode.
    esc-v2 (2026-12-12): the review with Karin of 2026-12-08. esc-v1.css stays in the folder for pages still in a cache.
+   2026-12-13: booking cards full width (styles only, same page markup, so the file keeps its name).
    When page text and this file change together after go-live, save it under a new name (esc-v3.css). */
 
-/* two ways to go: the same block on every Escalante page */
-.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:18px 0 0}
+/* two ways to go: the same block on every Escalante page. Each card runs the full width (Sunny, 2026-12-13: three price
+   boxes were cramped in a half-width card): name on top, price boxes across, then bullets on the left and buttons on the right.
+   A page that shows only one of the two cards (class "one") uses the same layout. */
+.ways{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:18px 0 0}
 .way{background:var(--panel);border-top:5px solid var(--red);padding:20px 22px 22px;display:flex;flex-direction:column}
 .way.alt{border-top-color:var(--green)}
 .way .k{font:700 .78rem/1.3 Lato,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green);margin:0 0 6px}
@@ -13,16 +16,24 @@
 .way-b{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
 .way-b .btn{flex:1 1 160px;margin:0}
 .way-b .btn.alt{flex-basis:100%}
-@media(max-width:760px){.ways{grid-template-columns:minmax(0,1fr)}}
-/* one card on its own (the Extravaganza page shows only the private card, the private page only the Extravaganza card):
-   name and bullets on the left, prices and buttons on the right */
-.ways.one{grid-template-columns:minmax(0,1fr)}
 @media(min-width:761px){
-  .ways.one .way{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:36px;grid-template-rows:auto auto 1fr;grid-template-areas:"h p" "u p" "u b"}
-  .ways.one .wh{grid-area:h}
-  .ways.one .wp{grid-area:p}
-  .ways.one ul{grid-area:u;margin-bottom:0}
-  .ways.one .way-b{grid-area:b;align-self:end;margin-top:16px}
+  .way{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:40px;grid-template-areas:"h h" "p p" "u b";padding:24px 28px 28px}
+  .way .wh{grid-area:h}
+  .way .wp{grid-area:p}
+  .way ul{grid-area:u;margin:20px 0 0}
+  .way .way-b{grid-area:b;align-self:end;margin-top:20px}
+  .way .px{gap:16px;margin-top:6px}
+  .way .px>div{padding:15px 20px 17px}
+  .way .px .l{font-size:.8rem}
+  .way .px .p{font-size:2.15rem;margin-top:7px}
+  .way .px .s{font-size:.92rem;margin-top:7px}
+  .way .px-cap{font-size:.92rem;margin-top:12px;max-width:none}
+}
+/* tablets: bullets and buttons stack, so button text stays on one line */
+@media(min-width:761px) and (max-width:980px){
+  .way{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "p" "u" "b"}
+  .way .way-b{align-self:auto}
+  .way-b .btn.alt{flex:1 1 160px}
 }
 
 /* the one price chart (review with Karin, 2026-12-08): three boxes with the same words on every page */
