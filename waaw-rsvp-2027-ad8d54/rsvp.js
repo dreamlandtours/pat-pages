@@ -28,7 +28,9 @@
 
   function sync() {
     going.hidden = !isGoing();
-    form.querySelectorAll('.req.if-going').forEach(function (s) { s.hidden = !isGoing(); });
+    form.querySelector('.phone-field').hidden = !isGoing();
+    form.querySelector('.maybe-note').hidden = val('attending') !== 'Maybe';
+    form.classList.toggle('is-maybe', val('attending') === 'Maybe');
     lodging.hidden = val('transport') !== 'Pick me up at my lodging';
     friendsMore.hidden = val('friends') !== 'Yes';
   }
@@ -64,8 +66,8 @@
     need('name', 'Enter your name.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) { setError(fieldOf('email'), 'Enter your email, like name@example.com.'); bad.push('email'); }
     need('attending', 'Choose Yes, Maybe or No.');
-    if (isGoing()) {
-      need('phone', 'Enter a cell phone number, so your guide can reach you on the day.');
+    if (isGoing()) need('phone', 'Enter a cell phone number, so your guide can reach you on the day.');
+    if (val('attending') === 'Yes') {
       need('lunch', 'Choose a lunch.');
       need('experience', 'Choose your hiking experience.');
       need('miles', 'Choose how far you like to hike.');

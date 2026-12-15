@@ -70,3 +70,5 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-
 .btn.secondary{background:#fff;color:var(--ink);border:2px solid var(--grey);padding:11px 22px}
 .btn.secondary:hover{background:var(--panel);border-color:var(--ink)}
 .band a{color:var(--ink);font-weight:700}
+.is-maybe .going .req{display:none}
+.maybe-note{margin:-6px 0 18px}
