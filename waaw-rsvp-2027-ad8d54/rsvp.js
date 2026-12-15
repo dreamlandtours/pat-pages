@@ -108,7 +108,7 @@
         if (!res || !res.ok) throw new Error((res && res.error) || 'not saved');
         form.hidden = true;
         var text;
-        if (data.attending === 'No') text = 'We’ll miss you on Saturday, February 27. Thanks for letting us know.';
+        if (data.attending === 'No') text = 'We’ll miss you on Sat, Feb 27. Thanks for letting us know.';
         else if (data.attending === 'Maybe') text = 'We’ve noted you as a maybe. A confirmation is on its way to ' + data.email + '. When you know for sure, send the form again.';
         else text = 'We can’t wait to see you in Kanab! A confirmation is on its way to ' + data.email + ', and your hike and social details follow in February.';
         done.querySelector('.done-text').textContent = text;
