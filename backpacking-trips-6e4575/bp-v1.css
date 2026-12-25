@@ -1,0 +1,423 @@
+/* Backpacking pages: additions to trip-v1.css and esc-v2.css for the backpacking hub, the trip pages and the three
+   shared pages (how a trip works, first trip, private trips). Loads last. Dreamland kit only. No dark mode.
+   When page text and this file change together after go-live, save it under a new name (bp-v2.css). */
+
+:root{--green-text:#557035;--sand:#f3e9dd}
+
+/* small green labels use the kit's text-safe green (4.9:1 on cream); the brighter green stays for large headings and fills */
+.way .k,.hikes .k,.next .k,.proof .who,.px .l,.tbl .kind,.tbl .slot,.tbl.stack td[data-l]::before,.daykey,.facts dt,.pane h3,.tbl thead th{color:var(--green-text)}
+.daykey{color:var(--grey)}
+
+/* a photo that is still to come: a tan block with a plain label, never a generated image */
+.noimg{display:flex;align-items:flex-end;width:100%;height:100%;min-height:150px;padding:12px 14px;background:var(--tan);color:var(--ink);font:700 .875rem/1.3 Lato,sans-serif}
+.hero.nophoto{background:var(--tan)}
+.hero.nophoto .hero-inner{position:static;color:var(--ink);padding:34px 20px 30px}
+.hero.nophoto h1{color:var(--red);text-shadow:none}
+.hero.nophoto .tag,.hero.nophoto .crumbs,.hero.nophoto .crumbs a{color:var(--ink);text-shadow:none}
+.hero.nophoto::after{display:none}
+
+/* hero on phones: the level marker sits on cream, so it takes the cream colours at every width below the photo-title breakpoint */
+@media(max-width:900px){
+  .hero.right{background:var(--cream);color:var(--ink)}
+  .hero.right .crumbs{text-shadow:none}
+  .hero.right .crumbs a{color:var(--red)}
+  .hero.right h1{color:var(--red);text-shadow:none}
+  .hero.right .tag{color:var(--green-text);text-shadow:none}
+  .hero.right .level{border-color:var(--tan)}
+  .hero.right .level b{background:var(--tan);color:var(--ink)}
+  .hero.right .level i{color:var(--ink);border-left-color:rgba(31,31,31,.3)}
+}
+@media(max-width:760px){
+  .hero.below .tag{color:var(--green-text)}
+}
+
+/* the trip film: Dreamland's own footage, served from the page's folder; it loads only when the guest presses play */
+.media .film{grid-column:span 2;grid-row:span 2;position:relative;overflow:hidden;background:var(--tan)}
+.media .film video{display:block;width:100%;height:100%;object-fit:cover}
+/* the play label is light, not solid red: the page keeps one solid button, "See dates and book" */
+.media .vid.film{background:var(--cream)}
+.media a.vid span{background:var(--panel);color:var(--ink);box-shadow:0 1px 6px rgba(31,31,31,.35)}
+.media a.vid span::before{border-left-color:var(--red)}
+.media a.vid:hover span{background:#fff}
+.media .film .play{position:absolute;left:14px;bottom:14px;background:var(--panel);color:var(--ink);border:0;box-shadow:0 1px 6px rgba(31,31,31,.35);cursor:pointer;text-align:left;
+  font:700 .9375rem/1.2 Lato,sans-serif;text-transform:uppercase;padding:12px 16px 12px 40px;min-height:44px}
+.media .film .play::before{content:"";position:absolute;left:16px;top:50%;margin-top:-7px;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--red)}
+.media .film .play:hover{background:#fff}
+.media .film .play small{display:block;font:400 .875rem/1.3 Lato,sans-serif;text-transform:none;color:var(--grey);margin-top:2px}
+.media .film .play[hidden]{display:none}
+@media(max-width:760px){.media .film{grid-row:span 2}}
+
+/* the three kinds of day: arrival day and departure day in town (green), the trail days between them (red) */
+.how3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin:18px 0 0}
+.how3>div{background:var(--panel);border-top:5px solid var(--green);padding:16px 20px 8px}
+.how3>div.trail{border-top-color:var(--red)}
+.how3 .k{font:700 .875rem/1.3 Lato,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green-text);margin:0 0 4px}
+.how3 .trail .k{color:var(--red)}
+.how3 h3{font:700 1.6875rem/1.08 var(--display);margin:0 0 8px;color:var(--ink)}
+.how3 p{font-size:.9375rem;line-height:1.5;margin:0 0 10px}
+.how3 ul{margin:0 0 10px}
+@media(max-width:820px){.how3{grid-template-columns:minmax(0,1fr)}}
+
+/* trip picker on the hub: three questions, answered in the browser, that hide the cards that don't fit */
+.pick{background:var(--panel);border-top:5px solid var(--green);padding:16px 22px 14px;margin:18px 0 0}
+.pick h3{margin:0 0 2px;font:700 1.6875rem/1.08 var(--display);color:var(--ink)}
+.pick fieldset{border:0;border-top:1px solid var(--tan);margin:0;padding:10px 0 6px}
+.pick fieldset:first-of-type{border-top:0}
+.pick legend{float:left;width:100%;font-weight:700;padding:0;margin:0 0 6px}
+.pick label{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin:0 18px 0 0;cursor:pointer}
+.pick input{accent-color:#971A20;width:18px;height:18px}
+.pick .out{font-weight:700;margin:6px 0 0;min-height:1.6em}
+.hikes li[hidden]{display:none}
+
+/* trip cards on the hub carry one more line: the trail price */
+.hikes .pr{font:700 1.5rem/1.1 var(--display);color:var(--ink);margin:0 0 10px}
+.hikes .pr small{font:400 .875rem/1.3 Lato,sans-serif;color:var(--grey)}
+.hikes .off{font-weight:700;color:var(--grey);margin:0 0 10px}
+
+/* a special departure in a dates table: bold text with a word, never a box that could pass for a button */
+.kind-t{font-weight:700;color:var(--green-text)}
+.tbl.dates td.trip a{font-weight:700}
+.tbl.dates td.trip small{display:block;font-size:.875rem;line-height:1.4;color:var(--grey);margin-top:4px}
+.tbl td.n b{font:700 1.3125rem/1.1 var(--display)}
+
+/* Desert Backpacking School tie-ins. Hidden on a live build until the School is live; on a preview they show with this label. */
+.sec>.ph,.school .ph{display:inline-block;background:var(--red);color:#fff;font:700 .875rem/1.3 Lato,sans-serif;letter-spacing:.07em;text-transform:uppercase;padding:5px 10px;margin:0 0 12px}
+.school.off,.signup.off{outline:2px dashed var(--tan);outline-offset:12px}
+a.school-off{text-decoration-style:dashed}
+.btn.off{opacity:.55;cursor:not-allowed}
+.schoolband{background:var(--panel);border-left:5px solid var(--green);padding:18px 22px 10px;max-width:78ch;margin:22px 0 0}
+.schoolband h3{margin:0 0 6px}
+
+/* gear we lend: what each guest is handed at the gear check */
+.kit{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.kit li{background:var(--panel);border-top:2px solid var(--tan);padding:12px 14px 14px;font-size:.9375rem;line-height:1.4}
+.kit b{display:block;font:700 1.5rem/1.1 var(--display);color:var(--ink);margin-bottom:4px}
+@media(max-width:900px){.kit{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.kit{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* a trip that is not running, or has no dates yet: a plain box that says so and what to do */
+.rule .btn{margin-top:4px}
+
+/* the sticky booking bar on the hub and the shared pages holds one solid button and the outlined phone button */
+.bookbar .btn.ghost{background:var(--panel)}
+.bookbar .btn.ghost:hover{background:var(--red);color:#fff}
+
+/* fact card price line: the unit stays with the number */
+.price .u{font:400 1.125rem/1.2 Lato,sans-serif;color:var(--grey)}
+
+/* buttons side by side share one height; the label of a longer one may wrap on a phone */
+.cta .btn,.way-b .btn,.bookbar .btn{min-height:46px}
+
+/* ---- page-ux standard (2026-12-22): measured faults fixed here, so the shared Escalante stylesheets stay untouched ---- */
+
+/* nothing under 13 px */
+.level,.level b,.level i{font-size:.875rem}
+@media(max-width:420px){.level{font-size:.875rem;letter-spacing:.04em}.level b,.level i{padding:9px 8px}}
+.daykey,.days .d small,.way .k,.hikes .k,.next .k,.proof .who,.px .l,.tbl .kind,.how3 .k,.sec>.ph,.school .ph,.signup .ph,.crumbs{font-size:.875rem}
+.px.big .l{font-size:1.3125rem}
+.proof .go,.hikes .go,.jump a,.askai .row a,.btn.sm{font-size:.875rem}
+.tbl caption,.px-cap,.px .s,.fit .fine,.signup .fine,.map figcaption,.side figcaption,figure figcaption,.hikes .f,.tbl.dates td.when small,.tbl.dates td.who small,.tbl.dates td.trip small,.price small,.bookbar .bb-t small,.proof .ctx,.stars{font-size:.875rem}
+@media(max-width:560px){.px.big .l{font-size:.875rem}}
+@media(max-width:760px){.bookbar .bb-b .btn{font-size:.875rem}}
+.ribbon{font-size:.875rem}
+
+/* everything a thumb taps is at least 44 px tall */
+.jump a,.askai .row a{display:inline-flex;align-items:center;min-height:44px}
+.crumbs a{display:inline-block;padding:14px 0;margin:-14px 0}
+.stars a,.proof .go,.hikes .go,.next a,.where a,.col>a{display:inline-block;padding:12px 0;margin:-12px 0}
+.next a{display:block;margin:0;padding:13px 0}
+.hikes .go{margin:0;padding:12px 0 0}
+.hikes h3 a{display:inline-block;padding:8px 0;margin:-8px 0}
+.btn.sm{min-height:44px}
+.fit label{min-height:44px;margin-bottom:0}
+.ribbon a{display:inline-block;padding:13px 0;margin:-13px 0 -13px 6px}
+.foot a{padding:12px 0}
+details.q summary{min-height:44px}
+.tbl th a,.tbl td.trip a{display:inline-block;padding:11px 0;margin:-11px 0}
+@media(max-width:980px){
+  html{scroll-padding-top:68px}
+  .bar{height:56px}
+  .burger nav{top:56px}
+  .lockup{display:flex;align-items:center;min-height:44px}
+  .lockup img{height:38px}
+  .subhead a{display:flex;align-items:center;min-height:44px}
+}
+
+/* the outlined phone button keeps its contrast on the tan band */
+.band .btn.ghost{background:var(--panel)}
+.band .btn.ghost:hover{background:var(--red);color:#fff}
+
+/* a heading sits nearer its own content than what is above it */
+.school .ph{margin-bottom:6px}
+.school h2{margin-top:6px}
+.how3 h3{margin-top:2px}
+blockquote.pull footer a{display:inline-block;padding:13px 0;margin:-13px 0}
+a.ph-mark{display:inline-block;min-width:24px;padding:11px 4px;margin:-11px 0}
+
+/* ---- sentence case everywhere in the page body (page standard rule 8; the site menu above keeps its own look) ---- */
+.btn,.crumbs,.facts dt,.pane h3,.days .d small,.tbl thead th,.tbl .kind,.proof .who,.proof .go,.next .k,.signup .ph,.media .vid span,
+.media .film .play,dialog.lb .lb-x,.daykey,.level,.way .k,.px .l,.hikes .k,.hikes .go,.how3 .k,.sec>.ph,.school .ph{text-transform:none}
+.crumbs,.days .d small,.tbl .kind,.proof .who,.next .k,.signup .ph,.daykey,.level,.way .k,.px .l,.hikes .k,.how3 .k,.sec>.ph,.school .ph{letter-spacing:.01em}
+.facts dt,.pane h3,.tbl thead th{letter-spacing:.2px}
+.facts dt{font-size:1.3125rem}
+.pane h3{font-size:1.5rem}
+.tbl thead th{font-size:1.3125rem}
+.btn{font-size:1.125rem}
+.btn.sm{font-size:.9375rem}
+.proof .go,.hikes .go{font-size:.9375rem}
+
+/* ---- one solid button per screen (page standard rule 5): the main action is solid red, everything else is outlined ---- */
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--tan);padding:11px 22px}
+.btn.alt:hover{background:var(--tan);filter:none}
+.btn.sm.alt{padding:9px 14px}
+.band .btn,.band .btn.ghost,.band .btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none;padding:11px 22px}
+.band .btn:hover,.band .btn.ghost:hover,.band .btn.alt:hover{background:var(--ink);color:#fff}
+@media(max-width:760px){
+  /* on a phone the bar at the bottom of the screen holds the solid button, so the same action in the page is outlined */
+  .card .cta .btn:not(.ghost),.rule .btn:not(.ghost){background:transparent;color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+}
+.hero.nophoto .hero-inner .tag{color:var(--ink)}
+
+/* text actions: a link that leads somewhere, bold red with a right arrow (page standard rules 5 and 7) */
+a.go{display:inline-block;font:700 .9375rem/1.3 Lato,sans-serif;color:var(--red);text-decoration:none;padding:13px 0;margin:-6px 0}
+a.go::after{content:" \2192"}
+a.go:hover{text-decoration:underline}
+.hikes .go{padding:14px 0 6px;margin:0}
+.tbl.dates td.act a.go{white-space:nowrap}
+span.ph-mark{display:inline;min-width:0;padding:0;margin:0;color:var(--red);font-weight:700}
+.school .ph{margin-bottom:14px}
+.school h2{margin:0 0 8px}
+.hikes .k{margin:0 0 8px}
+.hikes h3{margin:0 0 4px}
+.how3 .k{margin:0 0 8px}
+.how3 h3{margin:0 0 6px}
+.hikes .go{padding:14px 0 10px;min-height:44px}
+
+/* Rim to Rim status page: the status box, the folded trip descriptions, the alternatives */
+.rule.status{max-width:none;margin-top:0;margin-bottom:22px}
+.rule.status ul{margin:10px 0 10px 0}
+.rule.status .fine{margin-top:10px}
+details.trip-fold{border-top:2px solid var(--tan);max-width:86ch}
+details.trip-fold:last-of-type{border-bottom:2px solid var(--tan)}
+details.trip-fold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;font:700 1.5rem/1.2 var(--display);letter-spacing:.3px}
+details.trip-fold>summary::-webkit-details-marker{display:none}
+details.trip-fold>summary::after{content:"";flex:0 0 auto;width:12px;height:12px;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(45deg);margin:0 8px 6px 0}
+details.trip-fold[open]>summary::after{transform:rotate(225deg);margin-bottom:-4px}
+details.trip-fold h4{font:700 1.3125rem/1.2 var(--display);letter-spacing:.3px;margin:24px 0 8px}
+details.trip-fold>p{max-width:72ch}
+details.trip-fold .days{margin-top:8px}
+details.trip-fold{padding-bottom:0}
+details.trip-fold[open]{padding-bottom:22px}
+.facts.inline{max-width:72ch}
+@media (min-width:860px){.ways.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.way h3{margin:0 0 4px}
+.way h3+.k{margin:0 0 10px}
+.way .go{display:inline-flex;align-items:center;min-height:44px}
+.way .go{margin-top:auto}
+.rimline{margin-top:22px;padding:14px 16px;background:var(--panel);border-left:4px solid var(--tan)}
+/* hub price table on a phone: name, trail price and price per trail day only. The trip cards above carry the rest. */
+@media(max-width:620px){
+  .tbl.alltrips tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:baseline;padding:12px}
+  .tbl.alltrips th{grid-column:1;grid-row:1 / span 2}
+  .tbl.alltrips td{display:none}
+  .tbl.alltrips td[data-l="Trail price"],.tbl.alltrips td[data-l="Per trail day"]{display:block;grid-column:2;text-align:right}
+  .tbl.alltrips td[data-l]::before{content:none}
+  .tbl.alltrips td[data-l="Per trail day"]::after{content:" per trail day";color:var(--grey)}
+  .tbl.alltrips td:empty{display:none}
+}
+/* bookbar price line: on a phone the sticky bar keeps one line with the price above its two buttons, so the price is on the first screen */
+@media(max-width:760px){
+  .bookbar{flex-direction:column;align-items:stretch;gap:5px;padding:7px 12px 9px}
+  .bookbar .bb-t{display:block;text-align:center}
+  .bookbar .bb-n{display:none}
+  .bookbar .bb-t small{display:block;font:700 .875rem/1.3 Lato,sans-serif;color:var(--ink);margin:0}
+}
+
+/* level marker on a "below" hero: from 761 px the title sits on the photo, so the marker is white there like the title
+   (the tan and ink version is for phones, where the title sits on cream under the photo) */
+@media(min-width:761px){
+  .hero.below .level{border-color:#fff}
+  .hero.below .level b{background:#fff;color:var(--ink)}
+  .hero.below .level i{color:#fff;border-left-color:rgba(255,255,255,.55);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+}
+/* a page with no hero photo has its title on a tan band: the marked level is white there, the others ink */
+.hero.nophoto .level{border-color:rgba(31,31,31,.55)}
+.hero.nophoto .level b{background:#fff;color:var(--ink)}
+.hero.nophoto .level i{color:var(--ink);border-left-color:rgba(31,31,31,.3);text-shadow:none}
+
+/* ---- after the fresh-eyes review of 2026-12-25 ---- */
+/* one solid button per screen: the bar at the bottom holds it at every width, so the same action in the page is outlined */
+.card .cta .btn:not(.ghost),.rule .btn:not(.ghost){background:transparent;color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+.card .cta .btn:not(.ghost):hover,.rule .btn:not(.ghost):hover{background:var(--red);color:#fff}
+/* the closing band uses the same outlined pair as the facts card */
+/* red on tan is too faint to read (4.1:1), so the band is a light panel with a tan rule and its buttons are the page's outlined red */
+.band{background:var(--panel);border-top:5px solid var(--tan);border-bottom:1px solid var(--tan)}
+.band .btn,.band .btn.ghost,.band .btn.alt{background:transparent;color:var(--red);border:0;box-shadow:inset 0 0 0 2px var(--red);padding:13px 24px}
+.band .btn:hover,.band .btn.ghost:hover,.band .btn.alt:hover{background:var(--red);color:#fff}
+/* a line that opens in place ends in a down arrow, the same on every page */
+details.q summary::after{content:"";top:50%;right:8px;width:10px;height:10px;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:translateY(-75%) rotate(45deg);font:inherit}
+details.q[open] summary::after{content:"";transform:translateY(-25%) rotate(225deg)}
+/* long titles break into even lines */
+.hero h1{text-wrap:balance}
+/* the quick check: full width under the two columns, questions side by side on a computer */
+.sec.fitsec{padding-top:0;margin-top:-6px}
+.sec.fitsec .fit{max-width:none;margin-top:0}
+@media(min-width:900px){
+  .sec.fitsec .fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+  .sec.fitsec .fit>h3,.sec.fitsec .fit>p,.sec.fitsec .fit>.out{grid-column:1/-1}
+}
+/* phone: why you'd go, then the facts card, then the rest */
+@media(max-width:900px){
+  .top.trip{gap:0}
+  .top.trip>div:first-child{display:contents}
+  .top.trip .lead{order:1;margin-bottom:22px}
+  .top.trip>.card{order:2;margin-bottom:26px}
+  .top.trip>div:first-child>*:not(.lead){order:3}
+}
+/* phone: the price comparison takes 4 lines for each outfitter, not 7 */
+@media(max-width:620px){
+  .tbl.stack.cmp tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;row-gap:2px;padding:12px}
+  .tbl.stack.cmp td{padding:0}
+  .tbl.stack.cmp td:first-child{grid-column:1;font-weight:700}
+  .tbl.stack.cmp td[data-l="Price per person"]{grid-column:2;grid-row:1;font-weight:700;text-align:right}
+  .tbl.stack.cmp td[data-l="Price per person"]::before{content:none}
+  .tbl.stack.cmp td[data-l="Trail days"]{grid-column:1;grid-row:2}
+  .tbl.stack.cmp td[data-l="Per trail day"]{grid-column:2;grid-row:2;text-align:right}
+  .tbl.stack.cmp td[data-l="Gear to use"],.tbl.stack.cmp td[data-l="Hotel nights"],.tbl.stack.cmp td[data-l="Starts from"]{grid-column:1/-1;font-size:.875rem}
+  .tbl.stack.cmp td[data-l="Hotel nights"],.tbl.stack.cmp td[data-l="Starts from"]{display:inline}
+}
+
+/* Rim to Rim on a phone: the notice, then the card with the two actions, then the rest */
+@media(max-width:900px){
+  .top.rim{gap:0}
+  .top.rim>div:first-child{display:contents}
+  .top.rim .status{order:1;margin-bottom:22px}
+  .top.rim>.card{order:2;margin-bottom:26px}
+  .top.rim>div:first-child>*:not(.status){order:3}
+}
+.rule.status details.q{border-bottom:0;margin:0 0 8px}
+
+/* ---- after the second fresh-eyes round of 2026-12-25 ---- */
+/* Level marker: a three-step scale (dot, line, dot, line, dot) with the trip's own step filled in. The old row of boxes read
+   as a three-way switch to both review rounds and to the page check. Owner rule kept (Paul, 2026-11-24): a three-step
+   marker on the hero with the trip's step filled in. */
+.hero .level{display:flex;align-items:center;flex-wrap:wrap;border:0;margin:14px 0 0;font:400 .875rem/1.2 Lato,sans-serif;color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}
+.hero .level .lv{font-weight:700;margin-right:12px}
+.hero .level b,.hero .level i,.hero.right .level b,.hero.right .level i,.hero.below .level b,.hero.below .level i,.hero.nophoto .level b,.hero.nophoto .level i{display:inline-flex;align-items:center;gap:7px;padding:6px 0;background:none;border:0;color:inherit;text-shadow:none;font-style:normal}
+.hero .level b{font-weight:700}
+.hero .level i{font-weight:400}
+.hero .level b::before,.hero .level i::before{content:"";flex:none;width:12px;height:12px;box-sizing:border-box;border:2px solid currentColor;border-radius:50%}
+.hero .level b::before{background:currentColor}
+.hero .level i::after{content:attr(data-t)}
+.hero .level b+i,.hero .level i+i,.hero .level i+b,.hero.right .level b+i,.hero.right .level i+i,.hero.right .level i+b,.hero.below .level b+i,.hero.below .level i+i,.hero.below .level i+b,.hero.nophoto .level b+i,.hero.nophoto .level i+i,.hero.nophoto .level i+b{padding-left:30px;background:linear-gradient(currentColor,currentColor) 7px 50%/16px 2px no-repeat}
+@media(max-width:900px){.hero.right .level{color:var(--ink);filter:none}}
+.hero.below .level{color:var(--ink);filter:none}
+@media(min-width:761px){.hero.below .level{color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}}
+.hero.nophoto .level{color:var(--ink);filter:none}
+@media(max-width:480px){.hero .level .lv{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+  .hero .level b+i,.hero .level i+i,.hero .level i+b,.hero.right .level b+i,.hero.right .level i+i,.hero.right .level i+b,.hero.below .level b+i,.hero.below .level i+i,.hero.below .level i+b,.hero.nophoto .level b+i,.hero.nophoto .level i+i,.hero.nophoto .level i+b{padding-left:24px;background-size:12px 2px;background-position:6px 50%}}
+
+/* A phone has the sticky bar under the thumb on every page, so the same pair of buttons is not drawn again in the fact
+   card or in the closing band (both rounds: the main action showed three times in three looks). */
+@media(max-width:900px){
+  .top .card .cta{display:none}
+  .top.rim .card .cta{display:grid}
+  .top.rim .card .cta .tell{display:none}
+  .band{display:none}
+  /* phone order on a trip page: opening paragraph, fact card, jump links, then the rest */
+  .top.trip>div:first-child>.jump{order:3;margin:0 0 24px}
+  .top.trip>div:first-child>*:not(.lead):not(.jump){order:4}
+}
+
+/* A section that opens on a tap (the price comparison, the quick check): one line with the same arrow as an FAQ line. */
+details.q.fold{border-top:1px solid var(--tan);border-bottom:1px solid var(--tan);margin:18px 0 0}
+details.q.fold>summary{font-weight:700}
+details.q.fold[open]>summary{margin-bottom:6px}
+details.q.fold>.fit{border-top:0;padding:4px 0 18px;background:none;margin:0;max-width:none}
+details.q.fold .why{margin-top:22px}
+.sec.fitsec details.q.fold{margin-top:0}
+@media(min-width:900px){.sec.fitsec details.q.fold>.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+  .sec.fitsec details.q.fold>.fit>p,.sec.fitsec details.q.fold>.fit>.out{grid-column:1/-1}}
+.askline{margin-top:22px}
+
+/* "The other trips" on a phone: one short row per trip (small photo, level, name, price, arrow) instead of a full photo card. */
+@media(max-width:560px){
+  .hikes.rows{gap:10px}
+  .hikes.rows li{flex-direction:row;align-items:stretch;position:relative}
+  .hikes.rows a.ph,.hikes.rows .noph{flex:0 0 108px;aspect-ratio:auto;min-height:96px;font-size:1.125rem;padding:8px}
+  .hikes.rows .b{padding:10px 34px 10px 12px;justify-content:center;min-width:0}
+  .hikes.rows .b>p:not(.k):not(.pr):not(.off),.hikes.rows .go{display:none}
+  .hikes.rows h3{font-size:1.5rem;margin:0 0 2px}
+  .hikes.rows h3 a{position:static;padding:0;margin:0}
+  .hikes.rows h3 a::after{content:"";position:absolute;inset:0}
+  .hikes.rows .pr{font-size:1.125rem;margin:0}
+  .hikes.rows .off{margin:0;font-size:.875rem}
+  .hikes.rows li::after{content:"";position:absolute;right:14px;top:50%;width:9px;height:9px;border-top:3px solid var(--red);border-right:3px solid var(--red);transform:translateY(-50%) rotate(45deg)}
+}
+
+/* a long tagline breaks into even lines, so one word is not left alone on the last line */
+.hero .tag{text-wrap:balance}
+
+/* shared pages, after their fresh-eyes review of 2026-12-25 */
+/* the trip finder and the included lists open on a tap; inside the fold they lose their own panel top */
+details.q.fold>.pick{border-top:0;margin:0;padding:4px 0 12px;background:none}
+details.q.fold>.two{margin:8px 0 18px}
+.pane.add+details.q.fold{margin-top:22px}
+#price>.pane.add{max-width:78ch;margin-top:22px}
+/* a by-request trip in the price table: its status sits under its price */
+.tbl.alltrips td small{display:block;font:400 .875rem/1.3 Lato,sans-serif;color:var(--grey)}
+/* every departure of every trip, on a phone: two short blocks per departure, the special label only where there is one */
+@media(max-width:620px){
+  .tbl.dates.all tr{padding:12px}
+  .tbl.dates.all td.trip{margin-top:6px}
+  .tbl.dates.all td.who:empty{display:none}
+  .tbl.dates.all td.who{margin-top:6px}
+}
+/* one card alone in a row (the first-trip page): photo left, text right */
+@media(min-width:561px){
+  .hikes.one{grid-template-columns:minmax(0,1fr);max-width:900px}
+  .hikes.one li{flex-direction:row}
+  .hikes.one a.ph{flex:0 0 44%;aspect-ratio:auto;min-height:220px}
+  .hikes.one a.ph img{height:100%}
+}
+/* tap targets of the links added in this round: 44 px tall without moving the text */
+.hikes.rows h3 a{display:inline-block}
+@media(max-width:560px){.hikes.rows h3 a{display:inline-block;padding:10px 0;margin:-10px 0}}
+.facts dd>a,.why p>a{display:inline-block;padding:13px 0;margin:-13px 0}
+
+/* ---- third fresh-eyes round of 2026-12-25 ---- */
+/* the bottom bar holds the one pair of buttons at every width, so the fact card and the closing band do not repeat it */
+.top .card .cta,.band{display:none}
+.top.rim .card .cta{display:grid}
+.top.rim .card .cta .tell{display:none}
+.top.rim .card .cta .btn{font-size:1rem}
+/* a name and its comma stay together */
+.nw{white-space:nowrap}
+/* footer: links keep a 44 px tap height without pushing the lines of one sentence apart; the bar's space is part of the footer */
+.foot a{padding:12px 0;margin:-12px 0}
+.foot p{line-height:1.6}
+body.trip{padding-bottom:0}
+body.trip .foot .wrap{padding-bottom:104px}
+/* Rim to Rim: 4 alternative trips as 2 by 2 on a computer; jump links right under the fact card on a phone */
+@media(min-width:761px){#instead .hikes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.top.rim>div:first-child>.jump{order:3;margin:0 0 22px}.top.rim>div:first-child>*:not(.status):not(.jump){order:4}}
+/* the level definitions on the overview open in place */
+details.q.fold>.why{margin-top:10px}
+/* a trip without a hero photo: the photo row sits right under the title band, and the tagline matches the other pages */
+.hero.nophoto .hero-inner .tag{color:var(--green-text)}
+.hero.nophoto+.strip,.hero.nophoto+section.strip{margin-top:0}
+/* a page may show a different hero photo on phones (title in the band under the photo) than on wide screens (title on the photo) */
+.hero .hero-img.for-phone{display:none!important}
+@media(max-width:760px){
+  .hero .hero-img.for-wide{display:none!important}
+  .hero .hero-img.for-phone{display:block!important}
+  figure.side.dup-phone{display:none}
+}
+/* the title band of a trip without a hero photo is cream, like the band under every other hero on a phone (green on tan is too faint) */
+.hero.nophoto{background:var(--cream)}
+.facts dd .nw>a{display:inline-block;padding:13px 0;margin:-13px 0}
+
+/* ---- fourth fresh-eyes round of 2026-12-25 ---- */
+.px-cap{margin-bottom:22px}
+details.q.fold+p{margin-top:16px}
+@media(max-width:900px){.sec.fitsec{margin-top:22px}}
