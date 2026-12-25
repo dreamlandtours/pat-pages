@@ -314,7 +314,7 @@ details.q[open] summary::after{content:"";transform:translateY(-25%) rotate(225d
 .hero.below .level{color:var(--ink);filter:none}
 @media(min-width:761px){.hero.below .level{color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}}
 .hero.nophoto .level{color:var(--ink);filter:none}
-@media(max-width:480px){.hero .level .lv{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+@media(max-width:480px){.hero .level .lv{margin-right:8px}
   .hero .level b+i,.hero .level i+i,.hero .level i+b,.hero.right .level b+i,.hero.right .level i+i,.hero.right .level i+b,.hero.below .level b+i,.hero.below .level i+i,.hero.below .level i+b,.hero.nophoto .level b+i,.hero.nophoto .level i+i,.hero.nophoto .level i+b{padding-left:24px;background-size:12px 2px;background-position:6px 50%}}
 
 /* A phone has the sticky bar under the thumb on every page, so the same pair of buttons is not drawn again in the fact
@@ -421,3 +421,7 @@ details.q.fold>.why{margin-top:10px}
 .px-cap{margin-bottom:22px}
 details.q.fold+p{margin-top:16px}
 @media(max-width:900px){.sec.fitsec{margin-top:22px}}
+/* ---- polish from the fifth fresh-eyes round ---- */
+details.q.more+p,details.q+p.col{margin-top:16px}
+.hikes li>div{display:flex;flex-direction:column;flex:1}
+.hikes li>div>a.go,.hikes li>div>.go{margin-top:auto}

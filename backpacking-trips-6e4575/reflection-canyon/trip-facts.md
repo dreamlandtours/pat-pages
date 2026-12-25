@@ -29,9 +29,7 @@ Reflection Canyon is a 3-day guided backpacking trip in Grand Staircase-Escalant
 ## Who it suits
 - You'll carry about 35 pounds for about 8 miles on trail day 2 and again on trail day 3, on uneven ground with at least 700 feet of climbing each day. You need good endurance, strength and balance.
 - After the first several easy miles there's no trail. You'll walk on slickrock and in deep sand, and your guides find the way.
-- There's minimal shade and no reliable water along the way. You walk in full sun and carry your water.
-- The first trail day is mostly a drive: more than 50 miles of dirt road that gets rougher as it goes, then a short walk and a camp near the road.
-- It's a dry route. You walk on slickrock and sand, not in a creek.
+- It's a dry route with minimal shade and no reliable water along the way. You walk in full sun, on slickrock and sand, and carry your water.
 - You'll camp for 2 nights with no shower, and wear and sleep in the same set of clothing. Your guides teach the tricks of staying comfortable.
 
 ## What to bring
