@@ -51,17 +51,17 @@
 
   function onAdded(worry, fromTop) {
     added = true;
-    head.textContent = "\u2713 You're on the list" + (who.first_name ? ", " + who.first_name : "");
+    head.textContent = "\u2713\u2002You're on the list" + (who.first_name ? ", " + who.first_name : "");
     head.classList.add("done");
     $("su-intro").hidden = true; $("su-known").hidden = true; $("top-known").hidden = true;
     $("su-where").textContent = who.email ? "you at " + who.email : "your newsletter address";
     $("su-thanks").hidden = false;
     $("su-fixp").hidden = known; $("top-off").hidden = true;
-    // The undo shows beside the button that was tapped, not in both places.
-    $("top-undo").hidden = !(known && fromTop); $("su-undop").hidden = !(known && !fromTop);
+    // A newsletter reader leaves this list with the undo, not with the unsubscribe link, which ends the whole newsletter.
+    $("top-undo").hidden = !(known && fromTop); $("su-undop").hidden = !known; $("su-unsub").hidden = known;
     newOnly(true);
     topJoin.hidden = true; topAdd.hidden = false; topAdd.disabled = true;
-    topAdd.textContent = "\u2713 You're on the list"; topAdd.classList.add("pressed");
+    topAdd.textContent = "\u2713\u2002You're on the list"; topAdd.classList.add("pressed");
     if (worry) { noted(worry); }
     else { btn.disabled = false; btn.textContent = "Send my answer"; btn.classList.add("ghost"); if (fromTop) $("top-done").hidden = false; }
     if (!fromTop) head.focus({ preventScroll: true });
