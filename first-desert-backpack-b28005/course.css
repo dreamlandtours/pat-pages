@@ -101,3 +101,20 @@ body{font-size:17px}
 .chero [hidden],.signup [hidden]{display:none!important}
 .course .steps li{padding:9px 0}
 .course .steps .h{padding-top:6px}
+
+/* after the second review: the join button is solid, wide screens put the title beside the photo, a way back for a wrong address */
+html{scroll-padding-top:96px}
+#list{scroll-margin-top:96px}
+.linkbtn{background:none;border:0;padding:10px 0;min-height:44px;font:inherit;font-weight:700;color:var(--red);text-decoration:underline;cursor:pointer}
+.signup input[aria-invalid=true]{border:2px solid var(--red)}
+.course .after-fears{margin:18px 0 0}
+.course .after-fears a{display:inline-block;padding:10px 0;font-weight:700}
+@media(min-width:900px){
+  .chero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:stretch;max-width:1320px;margin:0 auto}
+  .chero picture{display:block;min-height:0}
+  .chero-img{height:100%;aspect-ratio:auto;min-height:400px;max-height:470px;object-position:20% 30%}
+  .chero-band{margin:0;max-width:560px;padding:26px 40px 26px;align-self:center}
+}
+.chero .top-done a,.signup p a[data-useform]{display:inline-block;padding:10px 0;margin:-10px 0}
+p>.linkbtn{margin:-10px 0}
+#su-fixp{margin:0 0 6px}

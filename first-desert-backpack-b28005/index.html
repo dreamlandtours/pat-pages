@@ -100,14 +100,15 @@
     <h1>Your First Desert Backpack</h1>
     <p class="tag">A course for hikers who'd love to sleep out in a canyon</p>
     <p class="lede">Short lessons at home and an 8-week walking plan. The finish line is 2 nights in Coyote Gulch.</p>
-    <p class="cta"><a class="btn ghost" id="top-join" href="#list">Join the interest list</a><button class="btn" id="top-add" type="button" hidden>Add me to the list</button></p>
+    <p class="cta"><a class="btn" id="top-join" href="#list">Join the interest list</a><button class="btn" id="top-add" type="button" hidden>Add me to the list</button></p>
+    <p class="top-done" id="top-known" hidden>One tap adds your newsletter address. <a href="#list" data-useform>Not you? Use the form</a></p>
     <p class="top-done" id="top-done" hidden>We'll write to you when the course opens. <a href="#list">Tell us what worries you most</a></p>
   </div>
 </section>
 
 <article class="wrap narrow course">
 
-<p class="open">We know backpacking isn't everyone's cup of tea. We also know plenty of hikers would love to wake up in a canyon, a night or two from the nearest road, and get stuck on the same worries: the pack will be too heavy, the gear will cost a fortune, the nights will be cold.</p>
+<p class="open">We know backpacking isn't everyone's cup of tea. We also know plenty of hikers would love to wake up in a canyon, a night or two from the nearest road, and get stuck on the same few worries.</p>
 <p>So we're building a course that takes those worries one at a time. Think of a couch-to-5K plan, but for backpacking: small steps, in order.</p>
 <p>You don't need to have slept outside before. You do need to like walking.</p>
 
@@ -115,7 +116,7 @@
 
 <div class="fear">
   <h3>&ldquo;I can't imagine carrying everything I need. It would be way too heavy.&rdquo;</h3>
-  <p>Plan on about 35 pounds, which is 4 one-gallon jugs of water in a backpack. You start with 2 jugs and build up over 8 weeks.</p>
+  <p>Plan on about 35 pounds, which is 4 one-gallon jugs of water in a backpack. You start with 15 pounds and build up over 8 weeks.</p>
   <details>
     <summary>How the course gets you ready to carry a pack</summary>
     <ul class="sq">
@@ -195,6 +196,8 @@
   <p>The trip at the end of the course will be for first-timers only, with extra time for packing and pacing.</p>
 </div>
 
+<p class="after-fears"><a href="#list">Join the interest list and tell us which worry is yours</a></p>
+
 <h2 id="covers">What the backpacking course covers, step by step</h2>
 <ol class="steps">
   <li><div><span class="h">Find out where you stand</span></div></li>
@@ -204,8 +207,9 @@
   <li><div><span class="h">Water, food and heat</span></div></li>
   <li><div><span class="h">Camp and sleep</span></div></li>
   <li><div><span class="h">Read the weather: rain, flash floods and when not to go</span></div></li>
-  <li><div><span class="h">Go: 2 nights in Coyote Gulch with our guides</span></div></li>
+  <li><div><span class="h">Go: the trip with our guides</span></div></li>
 </ol>
+<p>We're building the course now. How the lessons will reach you and what the course will cost aren't set yet. People on the interest list will hear first.</p>
 
 <h2 id="trip">Where the course leads: 2 nights in Coyote Gulch</h2>
 <figure class="pic">
@@ -218,7 +222,7 @@
   <div><dt>Length</dt><dd>3 days on the trail, 2 nights in the canyon</dd></div>
   <div><dt>Who it's for</dt><dd>First-time backpackers who hike regularly</dd></div>
   <div><dt>Guides</dt><dd>1 guide for every 5 guests. Every guide is a certified Wilderness First Responder.</dd></div>
-  <div><dt>Dates and price</dt><dd>Not set yet. People on the interest list will hear first.</dd></div>
+  <div><dt>Trip dates and price</dt><dd>Not set yet</dd></div>
 </dl>
 
 <figure class="pic">
@@ -230,8 +234,9 @@
   <p class="ph">Preview: this form is not connected yet. Pressing the button shows the confirmation. Nothing is sent or stored.</p>
   <h2 id="list-h" tabindex="-1">Join the interest list for the course</h2>
   <p id="su-intro">We're building the course now. Leave your email and we'll write to you when it opens. It costs nothing to be on the list.</p>
-  <p id="su-known" hidden>You already get our newsletter, so one tap does it.</p>
-  <p id="su-thanks" hidden>We'll write to you<span id="su-where"></span> when the course opens. If you change your mind, every email from us has an unsubscribe link.</p>
+  <p id="su-known" hidden>You already get our newsletter, so one tap adds that address. <a href="#list" data-useform>Not you? Use the form</a></p>
+  <p id="su-thanks" hidden>We'll write to <span id="su-where">you</span> when the course opens. If you change your mind, every email from us has an unsubscribe link.</p>
+  <p id="su-fixp" hidden><button type="button" class="linkbtn" id="su-fix">Wrong address? Enter it again</button></p>
   <form id="su" novalidate>
     <div class="f" data-newonly><label for="su-first">First name</label><input id="su-first" name="first_name" type="text" autocomplete="given-name" aria-describedby="su-first-err"><p class="err" id="su-first-err" hidden></p></div>
     <div class="f" data-newonly><label for="su-email">Email address</label><input id="su-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="su-email-err"><p class="err" id="su-email-err" hidden></p></div>
@@ -252,7 +257,7 @@
     <p class="err" id="su-err" role="alert" hidden></p>
     <button class="btn" type="submit" id="su-btn">Add me to the list</button>
   </form>
-  <p id="su-noted" hidden>&#10003; Thanks. We've noted your answer.</p>
+  <p id="su-noted" hidden>&#10003; Thanks. We've noted your answer: <span id="su-ans"></span>. <button type="button" class="linkbtn" id="su-change">Change my answer</button></p>
 </aside>
 
 </article>
