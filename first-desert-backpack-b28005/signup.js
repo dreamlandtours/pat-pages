@@ -28,7 +28,7 @@
 
   function say(id, msg) { var e = $(id); e.textContent = msg; e.hidden = !msg; }
   function clear() {
-    say("su-err", ""); say("su-first-err", ""); say("su-email-err", "");
+    say("su-err", ""); say("top-err", ""); say("su-first-err", ""); say("su-email-err", "");
     form.first_name.removeAttribute("aria-invalid"); form.email.removeAttribute("aria-invalid");
   }
   function busy(on, label) {
@@ -41,7 +41,7 @@
     if (!ENDPOINT) return setTimeout(then, 400);
     fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().then(function (d) { if (!r.ok || !d.ok) throw new Error(); then(); }); })
-      .catch(function () { busy(false); say("su-err", "That didn't go through. Please try again, or call us at (801) 251-6036 and we'll add you."); });
+      .catch(function () { busy(false); var m = "That didn't go through. Please try again, or call us at (801) 251-6036."; say("su-err", m); say("top-err", m); });
   }
 
   function noted(worry) {
@@ -56,7 +56,9 @@
     $("su-intro").hidden = true; $("su-known").hidden = true; $("top-known").hidden = true;
     $("su-where").textContent = who.email ? "you at " + who.email : "your newsletter address";
     $("su-thanks").hidden = false;
-    $("su-fixp").hidden = known;
+    $("su-fixp").hidden = known; $("top-off").hidden = true;
+    // The undo shows beside the button that was tapped, not in both places.
+    $("top-undo").hidden = !(known && fromTop); $("su-undop").hidden = !(known && !fromTop);
     newOnly(true);
     topJoin.hidden = true; topAdd.hidden = false; topAdd.disabled = true;
     topAdd.textContent = "\u2713 You're on the list"; topAdd.classList.add("pressed");
@@ -104,6 +106,20 @@
     topAdd.hidden = true; topAdd.disabled = false; topAdd.classList.remove("pressed"); topJoin.hidden = false;
     form.email.focus(); form.email.select();
   });
+  // The undo for a newsletter reader's one tap: takes the course tag off again.
+  function undo() {
+    clear();
+    post({ subscriber: sid, remove: true, company: form.company.value }, function () {
+      added = false;
+      head.textContent = HEAD; head.classList.remove("done");
+      $("su-thanks").hidden = true; $("su-undop").hidden = true; $("su-noted").hidden = true;
+      $("top-done").hidden = true; $("top-undo").hidden = true;
+      $("su-known").hidden = false; $("top-known").hidden = false; $("top-off").hidden = false;
+      form.hidden = false; btn.disabled = false; btn.textContent = "Add me to the list"; btn.classList.remove("ghost");
+      topAdd.disabled = false; topAdd.classList.remove("pressed"); topAdd.textContent = "Add me to the list";
+    });
+  }
+  document.querySelectorAll(".js-undo").forEach(function (b) { b.addEventListener("click", undo); });
   $("su-change").addEventListener("click", function () {
     $("su-noted").hidden = true; form.hidden = false;
     btn.disabled = false; btn.textContent = "Send my answer"; btn.classList.add("ghost");

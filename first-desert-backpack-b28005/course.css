@@ -117,4 +117,9 @@ html{scroll-padding-top:96px}
 }
 .chero .top-done a,.signup p a[data-useform]{display:inline-block;padding:10px 0;margin:-10px 0}
 p>.linkbtn{margin:-10px 0}
-#su-fixp{margin:0 0 6px}
+#su-fixp,#su-undop{margin:0 0 6px}
+/* after the third review: headings wrap evenly, tablets show the whole group, an undo for the one-tap add */
+.course h2,.signup h2{text-wrap:balance}
+@media(min-width:701px) and (max-width:899px){.chero-img{aspect-ratio:16/9;max-height:470px;object-position:30% 30%}}
+.chero .err{font-size:14px;color:var(--red);font-weight:700;margin:8px 0 0}
+.chero #top-undo{margin:2px 0 0}
