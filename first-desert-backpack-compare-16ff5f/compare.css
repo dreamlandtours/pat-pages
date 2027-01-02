@@ -1,0 +1,29 @@
+/* Price comparison in the "Course only" card. Loaded only when build.py gets --compare.
+   Phones: opens in place. Wide screens: an overlay that opens on hover, on a click and with the keyboard. */
+.cmp{margin-top:4px;position:relative}
+.cmp-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;color:var(--red);font:700 17px/1.3 Lato,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
+.cmp-btn svg{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;transition:transform .15s}
+.cmp-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.cmp-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.cmp-panel{padding:4px 0 0}
+.cmp-panel p{font-size:15px;line-height:1.45;margin:0 0 10px}
+.cmp-panel table,.cmp-panel thead,.cmp-panel tbody{display:block}
+.cmp-panel tr{display:grid;grid-template-columns:repeat(3,1fr);gap:1px 10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.cmp-panel th,.cmp-panel td{padding:0;text-align:left;font-weight:400;font-size:15px;line-height:1.35}
+.cmp-panel thead th{font-weight:700}
+.cmp-panel thead th:nth-child(2){color:var(--red)}
+.cmp-panel .nil{display:none}
+.cmp-panel tbody th{grid-column:1/-1;font-size:14px;font-weight:700;color:var(--green-text)}
+.cmp-panel tbody td:nth-child(2){font-weight:700}
+.cmp-panel .cmp-fit{margin:10px 0 4px}
+.cmp-panel .cmp-src{font-size:14px;color:#5f5f5f;margin:0}
+@media(min-width:800px){
+  .cmp-panel{position:absolute;right:-22px;top:calc(100% + 4px);width:min(620px,calc(100vw - 48px));z-index:5;background:var(--panel);border:2px solid var(--tan);box-shadow:0 12px 30px rgba(31,31,31,.22);padding:16px 20px}
+  .cmp-panel::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+  .cmp-panel.up{top:auto;bottom:calc(100% + 4px)}
+  .cmp-panel.up::before{top:auto;bottom:-10px}
+  .cmp-panel tr{grid-template-columns:1.05fr 1fr 1fr 1.02fr;gap:0 14px;padding:6px 0;align-items:baseline}
+  .cmp-panel .nil{display:block}
+  .cmp-panel tbody th{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){.cmp-btn svg{transition:none}}

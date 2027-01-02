@@ -1,0 +1,169 @@
+/* Your First Desert Backpack: course page with its interest list.
+   Loads after shell/shell.css (fonts, colour tokens, site header, buttons, footer) and school.css (steps, figures, sign-up).
+   Dreamland kit only: cream page, tan bands, light cards, canyon-red buttons. No dark mode.
+   Text sizes: title, section heading, body 17px, small 14px.
+   Rewritten 2027-01-01 (Sunny: closer to the Dreamland site, more photos, far less text). */
+:root{--green-text:#557035}
+html{scroll-padding-top:96px}
+body{font-size:17px}
+main h2{font-size:clamp(2rem,3.8vw,2.6rem);margin:0 0 14px;text-wrap:balance}
+main [hidden]{display:none!important}
+.ribbon{font-size:14px;letter-spacing:.02em;background:var(--red)}
+
+/* hero. Phones and tablets: the photo, then a tan band with the title, so the title never covers a face.
+   Computers: the photo fills the width and the title sits on its right side, beside the group. */
+.chero{position:relative;background:var(--tan)}
+.chero-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 50%}
+.chero-band{padding:18px 18px 22px}
+.chero .crumbs{margin:0 0 6px;font:700 14px/1.4 Lato,sans-serif;letter-spacing:.02em;color:var(--ink);text-shadow:none;text-transform:none}
+.chero h1{font:700 clamp(2.7rem,6.4vw,4.2rem)/1 var(--display);color:var(--red);text-wrap:balance}
+.chero .lede{margin:10px 0 16px}
+.chero .cta{margin:0}
+.chero .btn{padding:14px 26px;min-height:44px}
+.chero .top-done{margin:12px 0 0}
+.chero .top-done a{display:block;width:fit-content;padding:11px 0;color:var(--red-dark);font-weight:700}
+.chero .linkbtn{color:var(--red-dark)}
+.chero .err{font-size:14px;color:var(--red-dark);font-weight:700;margin:8px 0 0}
+.chero #top-undo{margin:0}
+.chero #top-undo .linkbtn{margin:0}
+@media(min-width:701px) and (max-width:899px){
+  .chero-img{aspect-ratio:16/9;max-height:470px;object-position:20% 30%}
+  .chero-band{padding:22px 28px 26px}
+}
+@media(min-width:900px){
+  .chero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);min-height:clamp(430px,38vw,600px)}
+  .chero picture{position:relative;min-height:100%}
+  .chero-img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;max-height:none;object-position:0% 25%}
+  .chero-band{align-self:center;padding:36px 40px 40px 44px}
+  .chero-band>*{max-width:440px}
+  .chero #top-known:not([hidden]){min-height:123px}
+  .chero #top-done{white-space:nowrap}
+}
+
+/* opening: the text beside a photo of the creek */
+.intro{display:grid;gap:24px;padding-top:30px;padding-bottom:34px}
+.intro p{margin:0 0 14px}
+.intro .wink{font-weight:700;margin:0;padding-left:14px;border-left:4px solid var(--tan)}
+.intro-pic{margin:0}
+.intro-pic img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--grey);margin-top:6px}
+@media(max-width:700px){.intro-pic{margin:0 -18px}.intro-pic figcaption{padding:0 18px}}
+@media(min-width:900px){
+  .intro{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:center;padding-top:50px;padding-bottom:54px}
+}
+
+/* tan bands */
+.band{background:var(--tan);margin:0;padding:0}
+.band .wrap{padding-top:40px;padding-bottom:42px}
+.band h2{color:var(--ink)}
+
+/* how the course works: 4 tiles */
+.how{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.how li{background:var(--panel);padding:16px 14px 16px;margin:0}
+.how svg{display:block;width:40px;height:40px;margin:0 0 10px;fill:none;stroke:var(--red);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.how .h{display:block;font:700 1.7rem/1.08 var(--display);letter-spacing:.01em;color:var(--ink)}
+.how .s{display:block;font-size:14px;line-height:1.4;color:var(--grey);margin-top:5px}
+@media(min-width:900px){.how{grid-template-columns:repeat(4,1fr);gap:18px}.how li{padding:22px 20px}}
+
+/* worries: the worry in the reader's words, one answer in ours */
+.worries{padding-bottom:46px}
+.worries .sub{margin:0 0 20px}
+.worries .sub em,.fear p{font-style:italic}
+.fears{display:grid;gap:14px}
+.fear{position:relative;background:var(--panel);border-top:3px solid var(--tan);padding:38px 18px 14px}
+.fear::before{content:"\201C";position:absolute;left:16px;top:4px;font:700 3.4rem/1 var(--display);color:var(--red)}
+@media(min-width:701px){.fear{padding:18px 20px 16px 58px}.fear::before{top:6px;font-size:4rem}}
+.fear h3{font:700 17px/1.4 Lato,sans-serif;color:var(--ink);margin:0 0 6px}
+.fear p{margin:0}
+.fear-pic{margin:0}
+.fear-pic img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+@media(max-width:700px){.fear-pic{margin:0 -18px 4px}.fear-pic figcaption{padding:0 18px}}
+.nw{white-space:nowrap}
+@media(min-width:860px){.fears{grid-template-columns:1fr 1fr;gap:18px}.fear:last-child{grid-column:1/-1}
+  .fear-pic{grid-column:1/-1}.fear-pic img{aspect-ratio:2/1;object-position:50% 90%}}
+/* on a wide screen the photo stands beside the first 2 worries and takes their height; narrower, that crop would cut a man off */
+@media(min-width:1080px){.fear-pic{grid-column:2;grid-row:1/span 2;display:flex;flex-direction:column;min-height:340px}
+  .fear-pic picture{flex:1;position:relative}.fear-pic img{position:absolute;inset:0;height:100%;aspect-ratio:auto;object-position:50% 70%}}
+
+/* why Coyote Gulch: the arch across the page, then the text beside the camp photo */
+.gulch-fig{margin:0}
+.gulch-fig figcaption{max-width:1080px;margin:0 auto;padding:7px 20px 0}
+.gulch-img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.gulch-text{display:grid;gap:22px;padding-top:22px;padding-bottom:26px}
+.gulch-text p{margin:0 0 14px}
+.gulch figure.pic{margin:0}
+.gulch figure.pic img{display:block;width:100%;height:auto}
+@media(min-width:701px){.gulch-img{aspect-ratio:auto;height:clamp(380px,46vw,640px);object-position:50% 38%}}
+@media(min-width:900px){.gulch-text{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:44px;align-items:start;padding-top:34px;padding-bottom:30px}}
+
+/* the 8 lessons: school.css draws the red numbers */
+.lessons{padding-top:26px;padding-bottom:44px}
+.lessons h2{margin-bottom:10px}
+.lessons ol.steps{padding-left:0;margin-bottom:0}
+.lessons .steps li{align-items:start;padding:11px 0}
+.lessons .steps li::before{font-size:2rem}
+.lessons .steps .h{display:block;font-weight:700;padding-top:4px}
+.lessons .steps .s{display:block}
+@media(min-width:900px){
+  .lessons ol.steps{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:48px}
+}
+
+/* 2 ways to join */
+.way-grid{display:grid;gap:14px}
+.way{background:var(--panel);padding:22px 22px 20px;display:flex;flex-direction:column}
+.way h3{font:700 1.7rem/1.08 var(--display);color:var(--red);margin:0 0 8px}
+.way p{margin:0 0 12px}
+.way p:last-child{margin-bottom:0}
+.way dl{margin:0;border-top:2px solid var(--tan)}
+.way dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.way dl div:last-child{border-bottom:0;padding-bottom:0}
+.way dt{font:700 14px/1.5 Lato,sans-serif;color:var(--green-text);padding-top:3px}
+.way dd{margin:0}
+.way-pic{margin:0}
+.way-pic picture{display:block;height:100%}
+.way-pic img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover}
+.ways-note{margin:18px 0 0;font-weight:700}
+/* ink and an underline: canyon red on tan is only 4.1:1 */
+.ways-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:800px){
+  .way-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:"trip own" "trip pic";gap:18px}
+  .way.trip{grid-area:trip}.way.own{grid-area:own}.way-pic{grid-area:pic;min-height:230px;position:relative}
+  .way-pic img{position:absolute;inset:0;aspect-ratio:auto}
+}
+
+/* interest list */
+.listwrap{padding-top:44px;padding-bottom:50px}
+#list{scroll-margin-top:96px}
+.signup{margin-top:0}
+.signup h2{margin:0 0 6px}
+.signup h2.done{color:var(--green-text)}
+.signup .ph{font-size:14px;line-height:1.4;text-transform:none;letter-spacing:0;background:var(--red);padding:8px 12px;display:block;margin:0 0 22px}
+.signup form{display:grid;gap:14px;margin:16px 0 4px;max-width:460px}
+.signup label{display:block;font-weight:700;font-size:14px;margin-bottom:5px}
+.signup input,.signup select{width:100%;min-height:48px;font:inherit;padding:10px 12px;border:1px solid var(--grey);border-radius:0;background:#fff;color:var(--ink)}
+.signup input[aria-invalid=true]{border:2px solid var(--red)}
+.signup .btn{justify-self:start;min-height:48px;padding:14px 26px;cursor:pointer}
+.signup .btn[disabled]{background:var(--grey);cursor:progress}
+.signup .err{color:var(--red);font-weight:700;margin:0}
+.signup .err::before{content:"\26A0  "}
+.signup .f .err{font-size:14px;margin:5px 0 0}
+.signup .hp{display:none}
+.signup .done-h{font:700 2rem/1.15 var(--display);color:var(--green-text);margin:8px 0 10px}
+.signup p a[data-useform]{display:inline-block;padding:10px 0;margin:-10px 0}
+#su-fixp,#su-undop{margin:0 0 6px}
+
+/* buttons and text buttons */
+.btn{font-size:17px}
+.btn.ghost{background:transparent;color:var(--red);border:2px solid var(--red);padding:12px 24px}
+.signup .btn.ghost{background:#fff;color:var(--red)}
+@media(hover:hover){.btn.ghost:hover,.signup .btn.ghost:hover{background:var(--red);color:#fff}}
+.btn.pressed,.btn.pressed:hover{background:var(--grey);color:#fff;border-color:var(--grey);cursor:default}
+.linkbtn{text-align:left;background:none;border:0;padding:10px 0;min-height:44px;font:inherit;font-weight:700;color:var(--red);text-decoration:underline;cursor:pointer}
+p>.linkbtn{margin:-10px 0}
+
+/* footer and header: text sizes and tap targets of 44px */
+.foot .ask{font-size:17px}
+.foot .small{font-size:14px;opacity:1;color:#cfc8b8}
+.foot a{padding:12px 0;margin:-10px 0}
+.subhead a{padding:6px 0}
+.lockup{padding:3px 0}
